@@ -1,7 +1,9 @@
+/* Shared by the site and the UI kit. The image spans the outer page margins. */
 .el .el-scene {
   position: relative;
   overflow: hidden;
   pointer-events: none;
+  margin-inline: calc(-1 * var(--p));
   aspect-ratio: 1.6;
 }
 .el .el-scene img {
@@ -13,22 +15,26 @@
   height: auto;
 }
 @media (min-width: 1000px) {
+  .el .el-hero {
+    height: 54vw;
+    height: clamp(max(520px, 40vw), 100svh - 90px, 54vw);
+  }
+  .el .el-hero .el-copy h1 {
+    font-size: min(3.75vw, 82px);
+  }
   .el .el-scene {
     position: absolute;
-    width: 112%;
-    aspect-ratio: 16/9;
-    top: -3%;
-    right: -6%;
+    inset: 0;
+    aspect-ratio: auto;
     z-index: -1;
+    mask-image: linear-gradient(black 72%, transparent 98%);
   }
   .el .el-scene img {
     width: 100%;
+    height: 100%;
     top: 0;
-  }
-}
-@media (max-width: 999px) {
-  .el .el-copy {
-    margin: 0 0 24px;
+    object-fit: cover;
+    object-position: center 40%;
   }
 }
 @media (min-width: 560px) and (max-width: 999px) {

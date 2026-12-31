@@ -100,7 +100,7 @@ function remember(position) {
 
 card?.addEventListener('click', (event) => {
   if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
-  const position = { y: scrollY, width: innerWidth };
+  const position = { y: scrollY, width: innerWidth, keyboard: event.detail === 0 };
   remember(position);
   try {
     sessionStorage.setItem(key, JSON.stringify(position));
@@ -120,12 +120,12 @@ function takePosition() {
 if (back) {
   const position = history.state?.catalogue || (!location.hash && takePosition());
   if (position) remember(position);
-  back.addEventListener('click', () => {
-    if (position) {
-      try {
-        sessionStorage.setItem(key, JSON.stringify(position));
-      } catch {}
-    }
+  back.addEventListener('click', (event) => {
+    if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+    const target = { ...position, keyboard: event.detail === 0 };
+    try {
+      sessionStorage.setItem(key, JSON.stringify(target));
+    } catch {}
   });
 }
 
@@ -134,7 +134,8 @@ if (card) {
     const position = history.state?.catalogue || (location.hash === '#maria' && takePosition());
     if (!position && location.hash !== '#maria') return;
     requestAnimationFrame(() => {
-      card.focus({ preventScroll: true });
+      // A fresh document treats unconditional focus() as keyboard navigation.
+      if (position?.keyboard) card.focus({ preventScroll: true });
       if (position?.width === innerWidth) scrollTo(0, position.y);
       else card.closest('article').scrollIntoView();
       remember(null);
