@@ -35,6 +35,9 @@
   --el-radius-m: 20px;
   --el-radius-l: 24px;
   --el-radius-pill: 999px;
+  --el-motion-flow: cubic-bezier(.2,.65,.25,1);
+  --el-motion-reveal: 780ms;
+  --el-motion-step: 105ms;
   --el-motion-fast: 160ms;
   --el-motion-base: 260ms;
   --el-motion-slow: 480ms;

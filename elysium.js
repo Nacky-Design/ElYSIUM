@@ -136,8 +136,8 @@ if (card) {
     requestAnimationFrame(() => {
       // A fresh document treats unconditional focus() as keyboard navigation.
       if (position?.keyboard) card.focus({ preventScroll: true });
-      if (position?.width === innerWidth) scrollTo(0, position.y);
-      else card.closest('article').scrollIntoView();
+      if (position?.width === innerWidth) scrollTo({ top: position.y, behavior: 'instant' });
+      else card.closest('article').scrollIntoView({ behavior: 'instant' });
       remember(null);
     });
   });
