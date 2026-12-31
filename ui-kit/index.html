@@ -1,0 +1,433 @@
+<!doctype html><html lang="ru"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>ELYSIUM · UI Kit</title>
+<link rel="stylesheet" href="elysium.css">
+<link rel="stylesheet" href="guide.css">
+<script defer src="elysium.js"></script></head><body class="el">
+
+<main class="el-wrap guide">
+<div class="bar el-split"><a class="el-brand" href="home.html"><svg class="mark" viewBox="0 0 48 48" style="stroke:none;fill:currentColor"><path d="M43 6C20 1 3 10 7 20C10 27 23 27 34 21C22 23 13 21 13 17C13 11 27 7 43 6Z"/><path d="M40 12C25 12 17 17 12 22C-6 39 19 53 44 31C20 43 3 35 15 24C22 18 30 16 40 12Z"/><path d="M41 22C31 31 21 35 14 31C19 30 30 28 41 22Z"/></svg> ELYSIUM</a><span class="el-small">Интерфейс студии &nbsp; / &nbsp; v1.0</span><a class="el-link" href="maria.html" >Профиль Маши<svg class="el-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13" fill="none"/></svg></a></div>
+<div class="banner">
+<div class="eyebrow">ELYSIUM &nbsp; / &nbsp; DESIGN SYSTEM</div>
+<h1 class="el-display">UI Kit</h1><p>От первого знакомства до выбора программы. Компоненты, правила и готовые страницы для разработки.</p>
+<div class="el-row"><a class="el-btn el-primary" href="home.html" >Смотреть главную<svg class="el-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13" fill="none"/></svg></a><a class="el-link" href="#usage" >Подключение<svg class="el-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13" fill="none"/></svg></a></div></div>
+<nav class="toc"><a href="#brand">01 &nbsp;Стиль</a><a href="#palette">02 &nbsp;Цвет</a><a href="#type">03 &nbsp;Шрифт</a><a href="#grid">04 &nbsp;Сетка</a><a href="#buttons">05 &nbsp;Действия</a><a href="#icons">06 &nbsp;Иконки</a><a href="#forms">07 &nbsp;Формы</a><a href="#navigation">08 &nbsp;Навигация</a><a href="#cards">09 &nbsp;Мастера</a><a href="#services">10 &nbsp;Программы</a><a href="#gallery">11 &nbsp;Профиль</a><a href="#patterns">12 &nbsp;Новые блоки</a><a href="#usage">13 &nbsp;Подключение</a></nav>
+<section id="brand">
+<div class="eyebrow">01 &nbsp; / &nbsp; ELYSIUM</div>
+<h2 class="el-h2">Светлый редакционный минимализм</h2><p class="intro el-body">В центре кадра человек. Тёплая кожа, мягкие тени и лиловый контровой свет создают атмосферу студии. Белое поле и спокойный ритм текста помогают сравнить мастеров и стоимость.</p>
+<div class="strip"><svg class="mark" viewBox="0 0 48 48" style="stroke:none;fill:currentColor"><path d="M43 6C20 1 3 10 7 20C10 27 23 27 34 21C22 23 13 21 13 17C13 11 27 7 43 6Z"/><path d="M40 12C25 12 17 17 12 22C-6 39 19 53 44 31C20 43 3 35 15 24C22 18 30 16 40 12Z"/><path d="M41 22C31 31 21 35 14 31C19 30 30 28 41 22Z"/></svg><span class="el-brand"><svg class="mark" viewBox="0 0 48 48" style="stroke:none;fill:currentColor"><path d="M43 6C20 1 3 10 7 20C10 27 23 27 34 21C22 23 13 21 13 17C13 11 27 7 43 6Z"/><path d="M40 12C25 12 17 17 12 22C-6 39 19 53 44 31C20 43 3 35 15 24C22 18 30 16 40 12Z"/><path d="M41 22C31 31 21 35 14 31C19 30 30 28 41 22Z"/></svg> ELYSIUM</span><span class="el-brand night"><svg class="mark" viewBox="0 0 48 48" style="stroke:none;fill:currentColor"><path d="M43 6C20 1 3 10 7 20C10 27 23 27 34 21C22 23 13 21 13 17C13 11 27 7 43 6Z"/><path d="M40 12C25 12 17 17 12 22C-6 39 19 53 44 31C20 43 3 35 15 24C22 18 30 16 40 12Z"/><path d="M41 22C31 31 21 35 14 31C19 30 30 28 41 22Z"/></svg> ELYSIUM</span></div>
+<h3 class="el-lead block">Фирменный знак · assets/mark.svg</h3>
+<div class="tiles">
+<div class="el-stack example">
+<h3 class="el-lead">Композиция</h3><p class="el-small">У заголовков общая левая ось. Справа размещаем портрет или короткое пояснение. Один главный акцент на группу действий.</p></div>
+<div class="el-stack example">
+<h3 class="el-lead">Фотография</h3><p class="el-small">Герой по грудь, глаза в верхней трети. В карточках один ракурс на мастера. Свет кабинета оставляем на фото, цвет интерфейса спокойнее.</p></div>
+<div class="el-stack example">
+<h3 class="el-lead">Голос</h3><p class="el-small">Обращаемся на «вы». Про ощущения говорим словами гостя. Называем цену, длительность и действие. Не обещаем медицинский результат.</p></div></div>
+<div class="spec"><strong>Логотип</strong><p>Высота знака 32 / 45 px. Охранное поле от половины высоты. Подпись Onest 540, трекинг 0,145 em. Не растягивать и не добавлять градиент.</p></div></section>
+<section id="palette">
+<div class="eyebrow">02 &nbsp; / &nbsp; ELYSIUM</div>
+<h2 class="el-h2">Цвет и глубина</h2><p class="intro el-body">Для текста используйте ink и text. Лиловый выделяет специальность, ссылку и фокус. Тонкая линия разделяет группы, edge обозначает поле ввода.</p>
+<div class="swatches">
+<div class="swatch" style="background:#201d21;color:white"><b>ink</b><span>#201D21</span></div>
+<div class="swatch" style="background:#58515e;color:white"><b>text</b><span>#58515E</span></div>
+<div class="swatch" style="background:#6a6270;color:white"><b>muted</b><span>#6A6270</span></div>
+<div class="swatch" style="background:#784598;color:white"><b>accent</b><span>#784598</span></div>
+<div class="swatch" style="background:#8241bd;color:white"><b>focus</b><span>#8241BD</span></div>
+<div class="swatch" style="background:#e8e4eb;color:#201d21"><b>line</b><span>#E8E4EB</span></div>
+<div class="swatch" style="background:#918897;color:#080509"><b>edge</b><span>#918897</span></div>
+<div class="swatch" style="background:#ffffff;color:#201d21"><b>paper</b><span>#FFFFFF</span></div>
+<div class="swatch" style="background:#f8f6fa;color:#201d21"><b>mist</b><span>#F8F6FA</span></div>
+<div class="swatch" style="background:#f3ebfa;color:#201d21"><b>lilac</b><span>#F3EBFA</span></div>
+<div class="swatch" style="background:#ac2945;color:white"><b>error</b><span>#AC2945</span></div>
+<div class="swatch" style="background:#20654d;color:white"><b>success</b><span>#20654D</span></div>
+<div class="swatch" style="background:#834c13;color:white"><b>warning</b><span>#834C13</span></div></div>
+<h3 class="el-lead block">Поверхности и радиусы</h3>
+<div class="tiles">
+<div class="swatch" style="border-radius:12px;">12 · поле / миниатюра</div>
+<div class="swatch" style="border-radius:20px;box-shadow:var(--el-shadow-soft)">20 · карточка / soft</div>
+<div class="swatch" style="border-radius:24px;background:var(--el-color-mist)">24 · портрет / диалог</div>
+<div class="swatch" style="border-radius:999px;color:white;background:var(--el-gradient-primary);box-shadow:var(--el-shadow-primary);justify-content:center;text-align:center">999 · primary</div></div></section>
+<section id="type">
+<div class="eyebrow">03 &nbsp; / &nbsp; ELYSIUM</div>
+<h2 class="el-h2">Onest Variable</h2><p class="intro el-body">Локальные WOFF2 с кириллицей и латиницей. Ниже указаны размеры для телефона и десктопа, затем вес и межстрочный интервал. На ширине от 1000 px включается крупная шкала.</p>
+<div class="type">
+<div class="meta">.el-display<br>48px → 80px · 430 / 1.05<br>-0.057em</div>
+<div class="el-display">Мария</div></div>
+<div class="type">
+<div class="meta">.el-h1<br>36px → 54px · 450 / 1.075<br>-0.037em</div>
+<div class="el-h1">Эстетика в каждом прикосновении</div></div>
+<div class="type">
+<div class="meta">.el-h2<br>32px → 50px · 440 / 1.1<br>-0.048em</div>
+<div class="el-h2">Мастера ELYSIUM</div></div>
+<div class="type">
+<div class="meta">.el-quote<br>23px → 31px · 430 / 1.24<br>-0.036em</div>
+<div class="el-quote">«Можно отдыхать в тишине»</div></div>
+<div class="type">
+<div class="meta">.el-h3<br>23px → 28px · 490 / 1.2<br>-0.035em</div>
+<div class="el-h3">Расслабляющий массаж</div></div>
+<div class="type">
+<div class="meta">.el-lead<br>18px → 20px · 500 / 1.4<br>-0.024em</div>
+<div class="el-lead">Студия массажа в центре Москвы</div></div>
+<div class="type">
+<div class="meta">.el-body<br>16px → 18px · 400 / 1.5<br>-0.015em</div>
+<div class="el-body">Перед сеансом обсудим, каким зонам уделить больше внимания.</div></div>
+<div class="type">
+<div class="meta">.el-label<br>16px → 17px · 500 / 1.4<br>-0.02em</div>
+<div class="el-label">Записаться к Маше</div></div>
+<div class="type">
+<div class="meta">.el-small<br>16px → 16px · 400 / 1.45<br>-0.012em</div>
+<div class="el-small">60 минут массажа + 15 минут на душ</div></div></section>
+<section id="grid">
+<div class="eyebrow">04 &nbsp; / &nbsp; ELYSIUM</div>
+<h2 class="el-h2">Сетка и ритм</h2><p class="intro el-body">Контейнер .el-wrap ограничен 1268 px. При ширине 1440 px остаётся по 86 px с каждой стороны. Сетка ниже меняется вместе с окном.</p>
+<div class="el-grid" id="rulers"></div>
+<div id="metrics" class="el-note"></div>
+<div class="spec"><strong>320–374</strong><p>4 колонки · поля 16 · промежутки 12 · секции 56</p></div>
+<div class="spec"><strong>375–559</strong><p>4 колонки · поля 20 · промежутки 12 · секции 56</p></div>
+<div class="spec"><strong>560–799</strong><p>8 колонок · поля 28 · промежутки 16 · секции 72</p></div>
+<div class="spec"><strong>800–999</strong><p>8 колонок · поля 40 · промежутки 20 · секции 72</p></div>
+<div class="spec"><strong>1000 и шире</strong><p>12 колонок · поля от 5,972 vw · промежутки 24 · секции 96</p></div>
+<div class="spec"><strong>Каталог</strong><p>1 / 2 / 3 / 5 равных карточек при 320 / 560 / 800 / 1160 px. Между пятью карточками 20 px.</p></div>
+<div class="spec"><strong>Профиль</strong><p>На 1440 px портрет 528 px, отступ 96 px, описание 644 px. С 800 px две части, ниже одна.</p></div>
+<h3 class="el-lead block">Шкала интервалов · px</h3>
+<div class="spacing"><span><i style="height:0px"></i>0</span><span><i style="height:4px"></i>4</span><span><i style="height:8px"></i>8</span><span><i style="height:12px"></i>12</span><span><i style="height:16px"></i>16</span><span><i style="height:20px"></i>20</span><span><i style="height:24px"></i>24</span><span><i style="height:28px"></i>28</span><span><i style="height:32px"></i>32</span><span><i style="height:36px"></i>36</span><span><i style="height:40px"></i>40</span><span><i style="height:48px"></i>48</span><span><i style="height:56px"></i>56</span><span><i style="height:64px"></i>64</span><span><i style="height:72px"></i>72</span><span><i style="height:80px"></i>80</span><span><i style="height:96px"></i>96</span><span><i style="height:112px"></i>112</span><span><i style="height:128px"></i>128</span></div>
+<h3 class="el-lead block">Правила близости</h3>
+<div class="tiles">
+<div class="el-stack example">
+<h3 class="el-lead">4–12 px</h3><p class="el-small">Подпись и значение, иконка и текст, строки внутри карточки.</p></div>
+<div class="el-stack example">
+<h3 class="el-lead">16–32 px</h3><p class="el-small">Смежные поля, заголовок и описание, горизонтальный отступ кнопки.</p></div>
+<div class="el-stack example">
+<h3 class="el-lead">36–128 px</h3><p class="el-small">Заголовок секции и карточки, крупные смысловые переходы.</p></div></div></section>
+<section id="buttons">
+<div class="eyebrow">05 &nbsp; / &nbsp; ELYSIUM</div>
+<h2 class="el-h2">Кнопки и состояния</h2><p class="intro el-body">Проверьте мышью и клавишей Tab. В матрице состояния закреплены для сравнения. В реальном интерфейсе стили включаются через псевдоклассы и атрибуты.</p>
+<h3 class="el-lead block">Основная · .el-btn.el-primary</h3>
+<div class="matrix">
+<div class="sample">
+<button class="el-btn el-primary " data-el="request" >Выбрать<svg class="el-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13" fill="none"/></svg></button><span>Обычная</span></div>
+<div class="sample">
+<button class="el-btn el-primary is-hover" data-el="request" >Выбрать<svg class="el-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13" fill="none"/></svg></button><span>Наведение</span></div>
+<div class="sample">
+<button class="el-btn el-primary is-down" data-el="request" >Выбрать<svg class="el-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13" fill="none"/></svg></button><span>Нажатие</span></div>
+<div class="sample">
+<button class="el-btn el-primary is-focus" data-el="request" >Выбрать<svg class="el-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13" fill="none"/></svg></button><span>Фокус</span></div>
+<div class="sample">
+<button class="el-btn el-primary " data-el="request" disabled aria-busy="true">Ждём</button><span>Загрузка</span></div>
+<div class="sample">
+<button class="el-btn el-primary " data-el="request" disabled>Выбрать<svg class="el-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13" fill="none"/></svg></button><span>Недоступна</span></div></div>
+<h3 class="el-lead block">Вторичная · .el-btn</h3>
+<div class="matrix">
+<div class="sample">
+<button class="el-btn " data-el="request" >Выбрать<svg class="el-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13" fill="none"/></svg></button><span>Обычная</span></div>
+<div class="sample">
+<button class="el-btn is-hover" data-el="request" >Выбрать<svg class="el-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13" fill="none"/></svg></button><span>Наведение</span></div>
+<div class="sample">
+<button class="el-btn is-down" data-el="request" >Выбрать<svg class="el-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13" fill="none"/></svg></button><span>Нажатие</span></div>
+<div class="sample">
+<button class="el-btn is-focus" data-el="request" >Выбрать<svg class="el-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13" fill="none"/></svg></button><span>Фокус</span></div>
+<div class="sample">
+<button class="el-btn " data-el="request" disabled aria-busy="true">Ждём</button><span>Загрузка</span></div>
+<div class="sample">
+<button class="el-btn " data-el="request" disabled>Выбрать<svg class="el-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13" fill="none"/></svg></button><span>Недоступна</span></div></div>
+<h3 class="el-lead block">Текстовая · .el-link</h3>
+<div class="matrix">
+<div class="sample">
+<button class="el-link " data-el="request" >Выбрать<svg class="el-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13" fill="none"/></svg></button><span>Обычная</span></div>
+<div class="sample">
+<button class="el-link is-hover" data-el="request" >Выбрать<svg class="el-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13" fill="none"/></svg></button><span>Наведение</span></div>
+<div class="sample">
+<button class="el-link is-down" data-el="request" >Выбрать<svg class="el-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13" fill="none"/></svg></button><span>Нажатие</span></div>
+<div class="sample">
+<button class="el-link is-focus" data-el="request" >Выбрать<svg class="el-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13" fill="none"/></svg></button><span>Фокус</span></div>
+<div class="sample">
+<button class="el-link " data-el="request" disabled aria-busy="true">Ждём</button><span>Загрузка</span></div>
+<div class="sample">
+<button class="el-link " data-el="request" disabled>Выбрать<svg class="el-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13" fill="none"/></svg></button><span>Недоступна</span></div></div>
+<h3 class="el-lead block">Круглая · .el-round</h3>
+<div class="matrix">
+<div class="sample">
+<button class="el-round " data-el="notice" aria-label="Дальше"  data-note="Следующая карточка"><svg class="el-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-7-7 7 7-7 7" fill="none"/></svg></button><span>Обычная</span></div>
+<div class="sample">
+<button class="el-round is-hover" data-el="notice" aria-label="Дальше"  data-note="Следующая карточка"><svg class="el-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-7-7 7 7-7 7" fill="none"/></svg></button><span>Наведение</span></div>
+<div class="sample">
+<button class="el-round is-down" data-el="notice" aria-label="Дальше"  data-note="Следующая карточка"><svg class="el-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-7-7 7 7-7 7" fill="none"/></svg></button><span>Нажатие</span></div>
+<div class="sample">
+<button class="el-round is-focus" data-el="notice" aria-label="Дальше"  data-note="Следующая карточка"><svg class="el-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-7-7 7 7-7 7" fill="none"/></svg></button><span>Фокус</span></div>
+<div class="sample">
+<button class="el-round " data-el="notice" aria-label="Дальше" disabled aria-busy="true" data-note="Следующая карточка"></button><span>Загрузка</span></div>
+<div class="sample">
+<button class="el-round " data-el="notice" aria-label="Дальше" disabled data-note="Следующая карточка"><svg class="el-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-7-7 7 7-7 7" fill="none"/></svg></button><span>Недоступна</span></div></div>
+<h3 class="el-lead block">Фильтр · .el-chip</h3>
+<div class="matrix">
+<div class="sample">
+<button class="el-chip " data-el="toggle"  aria-pressed="false">60 минут</button><span>Обычная</span></div>
+<div class="sample">
+<button class="el-chip is-hover" data-el="toggle"  aria-pressed="false">60 минут</button><span>Наведение</span></div>
+<div class="sample">
+<button class="el-chip is-down" data-el="toggle"  aria-pressed="false">60 минут</button><span>Нажатие</span></div>
+<div class="sample">
+<button class="el-chip is-focus" data-el="toggle"  aria-pressed="false">60 минут</button><span>Фокус</span></div>
+<div class="sample">
+<button class="el-chip " data-el="toggle" disabled aria-busy="true" aria-pressed="false">Ждём</button><span>Загрузка</span></div>
+<div class="sample">
+<button class="el-chip " data-el="toggle" disabled aria-pressed="false">60 минут</button><span>Недоступна</span></div></div>
+<h3 class="el-lead block">Размеры и выбор</h3>
+<div class="el-row">
+<button class="el-btn el-primary" data-el="request" data-choice="Хочу записаться к Маше">Записаться к Маше<svg class="el-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13" fill="none"/></svg></button>
+<button class="el-btn el-compact" data-el="request" >Записаться<svg class="el-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13" fill="none"/></svg></button>
+<button class="el-round " data-el="notice" aria-label="Назад" data-note="Назад"><svg class="el-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M21 12H3m7-7-7 7 7 7" fill="none"/></svg></button>
+<div data-single class="el-row">
+<button class="el-chip" data-el="toggle" aria-pressed="true">60 минут</button>
+<button class="el-chip" data-el="toggle" aria-pressed="false">90 минут</button></div></div>
+<div class="spec"><strong>Размеры</strong><p>44 px компактная, 52 px на мобильном, 60 px на десктопе. Круглая 48 px. Минимальная зона нажатия 44 × 44 px.</p></div>
+<details class="snippet"><summary>Разметка · группа действий</summary>
+<textarea aria-label="Код компонента" readonly onclick="this.select()">&lt;button class=&quot;el-btn el-primary&quot; data-el=&quot;request&quot; data-choice=&quot;Хочу записаться к Маше&quot;&gt;Записаться к Маше&lt;svg class=&quot;el-icon&quot; aria-hidden=&quot;true&quot; viewBox=&quot;0 0 24 24&quot;&gt;&lt;path d=&quot;M5 19 19 5M6 5h13v13&quot; fill=&quot;none&quot;/&gt;&lt;/svg&gt;&lt;/button&gt;&lt;a class=&quot;el-btn&quot; href=&quot;maria.html#programs&quot; &gt;Программы и цены&lt;/a&gt;</textarea></details></section>
+<section id="icons">
+<div class="eyebrow">06 &nbsp; / &nbsp; ELYSIUM</div>
+<h2 class="el-h2">Иконки</h2><p class="intro el-body">24 × 24, контур 1,6 px, скруглённые окончания. Цвет берём из currentColor. У кнопки без текста должен быть aria-label. Все SVG лежат в icons/.</p>
+<div class="symbols">
+<div class="sample"><svg class="el-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13" fill="none"/></svg><code>arrow</code></div>
+<div class="sample"><svg class="el-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v18m-7-7 7 7 7-7" fill="none"/></svg><code>down</code></div>
+<div class="sample"><svg class="el-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M21 12H3m7-7-7 7 7 7" fill="none"/></svg><code>back</code></div>
+<div class="sample"><svg class="el-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-7-7 7 7-7 7" fill="none"/></svg><code>next</code></div>
+<div class="sample"><svg class="el-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19" fill="none"/></svg><code>close</code></div>
+<div class="sample"><svg class="el-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 8h18M3 16h18" fill="none"/></svg><code>menu</code></div>
+<div class="sample"><svg class="el-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 22S4 14 4 9a8 8 0 1 1 16 0c0 5-8 13-8 13ZM15 9a3 3 0 1 1-6 0 3 3 0 1 1 6 0" fill="none"/></svg><code>pin</code></div>
+<div class="sample"><svg class="el-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M20 15A9 9 0 0 1 9 3a9 9 0 1 0 11 12ZM17 3v6M14 6h6" fill="none"/></svg><code>moon</code></div>
+<div class="sample"><svg class="el-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M6 4L20 12L6 20Z" fill="currentColor"/></svg><code>play</code></div>
+<div class="sample"><svg class="el-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 10V4h6M14 4h6v6M4 14v6h6M14 20h6v-6" fill="none"/></svg><code>expand</code></div>
+<div class="sample"><svg class="el-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12l6 6 10-12" fill="none"/></svg><code>check</code></div>
+<div class="sample"><svg class="el-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 4v16M4 12h16" fill="none"/></svg><code>plus</code></div>
+<div class="sample"><svg class="el-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M8 5v14m8-14v14" fill="none"/></svg><code>pause</code></div>
+<div class="sample"><svg class="el-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 9h4l5-5v16l-5-5H3ZM16 8q4 4 0 8M19 5q7 7 0 14" fill="none"/></svg><code>sound</code></div>
+<div class="sample"><svg class="el-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 9h4l5-5v16l-5-5H3ZM16 9l6 6M16 15l6-6" fill="none"/></svg><code>mute</code></div>
+<div class="sample"><svg class="el-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M21 12a9 9 0 1 1-18 0 9 9 0 1 1 18 0M12 7v5l4 2" fill="none"/></svg><code>clock</code></div>
+<div class="sample"><svg class="el-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 5h16v16H4ZM8 3v4M16 3v4M4 10h16" fill="none"/></svg><code>calendar</code></div>
+<div class="sample"><svg class="el-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 4h16v13H9l-5 4ZM8 9h8m-8 4h5" fill="none"/></svg><code>chat</code></div>
+<div class="sample"><svg class="el-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 18c0-3 4-5 9-5s9 2 9 5-18 3-18 0ZM7 10c0-2 3-4 6-4s5 1 5 3-11 4-11 1Z" fill="none"/></svg><code>stones</code></div>
+<div class="sample"><svg class="el-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M2 12h1M6 8v8M10 4v16M14 7v10M18 9v6M22 12h-1" fill="none"/></svg><code>pressure</code></div>
+<div class="sample"><svg class="el-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M15 12a6.5 6.5 0 1 1-13 0 6.5 6.5 0 1 1 13 0ZM22 12a6.5 6.5 0 1 1-13 0 6.5 6.5 0 1 1 13 0Z" fill="none"/></svg><code>duet</code></div>
+<div class="sample"><svg class="el-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M2 12h5l3-8 4 16 3-8h5" fill="none"/></svg><code>sport</code></div>
+<div class="sample"><svg class="el-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M2 7q5-4 10 0t10 0M2 12q5-4 10 0t10 0M2 17q5-4 10 0t10 0" fill="none"/></svg><code>waves</code></div></div>
+<details class="snippet"><summary>Разметка · inline SVG</summary>
+<textarea aria-label="Код компонента" readonly onclick="this.select()">&lt;svg class=&quot;el-icon&quot; aria-hidden=&quot;true&quot; viewBox=&quot;0 0 24 24&quot;&gt;&lt;path d=&quot;M2 12h1M6 8v8M10 4v16M14 7v10M18 9v6M22 12h-1&quot; fill=&quot;none&quot;/&gt;&lt;/svg&gt;</textarea></details></section>
+<section id="forms">
+<div class="eyebrow">07 &nbsp; / &nbsp; ELYSIUM</div>
+<h2 class="el-h2">Формы и обратная связь</h2><p class="intro el-body">Образцы для записи и Academy. Оставляйте видимой подпись поля. Ошибку объясняйте рядом с ним. Контакт и согласие запрашивайте только при реальной отправке.</p>
+<div class="cols">
+<label class="el-field">Имя<input placeholder="Как к вам обращаться?"></label>
+<label class="el-field">Заполнено<input value="Александра"></label>
+<label class="el-field">В фокусе<input class="is-focus" value="Мария"></label>
+<label class="el-field">Телефон<input type="tel" value="+7 90" aria-invalid="true" aria-describedby="phone-error"><span id="phone-error" class="el-error">Допишите номер телефона</span></label>
+<label class="el-field">Подтверждённый выбор<input readonly value="Мария"><span class="el-success">Мастер выбран</span></label>
+<label class="el-field">Время визита<input disabled placeholder="Согласуем при обращении"></label>
+<label class="el-field">Программа<select><option>Расслабляющий массаж</option><option>Креольский массаж</option><option>Массаж горячими камнями</option></select></label>
+<label class="el-field">Комментарий
+<textarea placeholder="Удобное время" rows="3"></textarea></label>
+<div>
+<label class="el-check"><input type="checkbox" checked>Нужна помощь</label>
+<label class="el-check"><input name="mode" type="radio" checked>Сообщение</label>
+<label class="el-check"><input name="mode" type="radio">Звонок</label>
+<label class="el-check"><input type="checkbox" disabled>Недоступно</label></div></div>
+<details class="snippet"><summary>Разметка · поля формы</summary>
+<textarea aria-label="Код компонента" readonly onclick="this.select()">&lt;div class=&quot;cols&quot;&gt;&lt;label class=&quot;el-field&quot;&gt;Имя&lt;input placeholder=&quot;Как к вам обращаться?&quot;&gt;&lt;/label&gt;&lt;label class=&quot;el-field&quot;&gt;Заполнено&lt;input value=&quot;Александра&quot;&gt;&lt;/label&gt;&lt;label class=&quot;el-field&quot;&gt;В фокусе&lt;input class=&quot;is-focus&quot; value=&quot;Мария&quot;&gt;&lt;/label&gt;&lt;label class=&quot;el-field&quot;&gt;Телефон&lt;input type=&quot;tel&quot; value=&quot;+7 90&quot; aria-invalid=&quot;true&quot; aria-describedby=&quot;phone-error&quot;&gt;&lt;span id=&quot;phone-error&quot; class=&quot;el-error&quot;&gt;Допишите номер телефона&lt;/span&gt;&lt;/label&gt;&lt;label class=&quot;el-field&quot;&gt;Подтверждённый выбор&lt;input readonly value=&quot;Мария&quot;&gt;&lt;span class=&quot;el-success&quot;&gt;Мастер выбран&lt;/span&gt;&lt;/label&gt;&lt;label class=&quot;el-field&quot;&gt;Время визита&lt;input disabled placeholder=&quot;Согласуем при обращении&quot;&gt;&lt;/label&gt;&lt;label class=&quot;el-field&quot;&gt;Программа&lt;select&gt;&lt;option&gt;Расслабляющий массаж&lt;/option&gt;&lt;option&gt;Креольский массаж&lt;/option&gt;&lt;option&gt;Массаж горячими камнями&lt;/option&gt;&lt;/select&gt;&lt;/label&gt;&lt;label class=&quot;el-field&quot;&gt;Комментарий&lt;textarea placeholder=&quot;Удобное время&quot; rows=&quot;3&quot;&gt;&lt;/textarea&gt;&lt;/label&gt;&lt;div&gt;&lt;label class=&quot;el-check&quot;&gt;&lt;input type=&quot;checkbox&quot; checked&gt;Нужна помощь&lt;/label&gt;&lt;label class=&quot;el-check&quot;&gt;&lt;input name=&quot;mode&quot; type=&quot;radio&quot; checked&gt;Сообщение&lt;/label&gt;&lt;label class=&quot;el-check&quot;&gt;&lt;input name=&quot;mode&quot; type=&quot;radio&quot;&gt;Звонок&lt;/label&gt;&lt;label class=&quot;el-check&quot;&gt;&lt;input type=&quot;checkbox&quot; disabled&gt;Недоступно&lt;/label&gt;&lt;/div&gt;&lt;/div&gt;</textarea></details>
+<h3 class="el-lead block">Состояния данных</h3>
+<div class="cols">
+<div class="el-loader" role="status" aria-label="Загружаем"></div>
+<div class="el-note">По этому фильтру мастеров нет.<br><a class="el-link" href="home.html#masters" >Все мастера<svg class="el-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13" fill="none"/></svg></a></div>
+<div class="el-stack">
+<div class="el-note el-error" role="alert">Не удалось загрузить расписание</div>
+<div class="el-note el-warning">Время уточнит администратор</div>
+<div class="el-note el-success" role="status">Программа выбрана</div></div></div></section>
+<section id="navigation">
+<div class="eyebrow">08 &nbsp; / &nbsp; ELYSIUM</div>
+<h2 class="el-h2">Навигация и диалоги</h2><p class="intro el-body">Логотип возвращает на главную. На узком экране остаются логотип, запись и меню. Нажмите Esc, чтобы закрыть диалог и вернуть фокус.</p>
+<header class="el-head"><a class="el-brand" href="home.html"><svg class="mark" viewBox="0 0 48 48" style="stroke:none;fill:currentColor"><path d="M43 6C20 1 3 10 7 20C10 27 23 27 34 21C22 23 13 21 13 17C13 11 27 7 43 6Z"/><path d="M40 12C25 12 17 17 12 22C-6 39 19 53 44 31C20 43 3 35 15 24C22 18 30 16 40 12Z"/><path d="M41 22C31 31 21 35 14 31C19 30 30 28 41 22Z"/></svg> ELYSIUM</a>
+<nav class="el-nav"><a href="home.html#masters">Мастера</a><a href="maria.html#programs">Программы и цены</a><a href="index.html#space">Пространство</a><a href="index.html#academy">Обучение</a><a href="index.html#contacts">Контакты</a></nav><a class="el-place" href="index.html#contacts"><svg class="el-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 22S4 14 4 9a8 8 0 1 1 16 0c0 5-8 13-8 13ZM15 9a3 3 0 1 1-6 0 3 3 0 1 1 6 0" fill="none"/></svg>Китай-город</a>
+<button class="el-mobile el-btn el-compact el-primary" data-el="request" >Записаться</button>
+<button class="el-round el-mobile" data-el="menu" aria-label="Меню" ><svg class="el-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 8h18M3 16h18" fill="none"/></svg></button></header>
+<div class="el-row">
+<button class="el-btn" data-el="menu" >Открыть меню<svg class="el-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 8h18M3 16h18" fill="none"/></svg></button>
+<button class="el-btn el-primary" data-el="request" data-choice="Хочу записаться к Маше">Записаться к Маше<svg class="el-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13" fill="none"/></svg></button>
+<button class="el-btn" data-el="clip" >Видео<svg class="el-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M6 4L20 12L6 20Z" fill="currentColor"/></svg></button><a class="el-link" href="home.html" >Открыть главную<svg class="el-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13" fill="none"/></svg></a></div>
+<details class="snippet"><summary>Разметка · шапка</summary>
+<textarea aria-label="Код компонента" readonly onclick="this.select()">&lt;header class=&quot;el-head el-wrap&quot;&gt;&lt;a class=&quot;el-brand&quot; href=&quot;home.html&quot;&gt;&lt;svg class=&quot;mark&quot; viewBox=&quot;0 0 48 48&quot; style=&quot;stroke:none;fill:currentColor&quot;&gt;&lt;path d=&quot;M43 6C20 1 3 10 7 20C10 27 23 27 34 21C22 23 13 21 13 17C13 11 27 7 43 6Z&quot;/&gt;&lt;path d=&quot;M40 12C25 12 17 17 12 22C-6 39 19 53 44 31C20 43 3 35 15 24C22 18 30 16 40 12Z&quot;/&gt;&lt;path d=&quot;M41 22C31 31 21 35 14 31C19 30 30 28 41 22Z&quot;/&gt;&lt;/svg&gt; ELYSIUM&lt;/a&gt;&lt;nav class=&quot;el-nav&quot;&gt;&lt;a href=&quot;home.html#masters&quot;&gt;Мастера&lt;/a&gt;&lt;a href=&quot;maria.html#programs&quot;&gt;Программы и цены&lt;/a&gt;&lt;a href=&quot;index.html#space&quot;&gt;Пространство&lt;/a&gt;&lt;a href=&quot;index.html#academy&quot;&gt;Обучение&lt;/a&gt;&lt;a href=&quot;index.html#contacts&quot;&gt;Контакты&lt;/a&gt;&lt;/nav&gt;&lt;a class=&quot;el-place&quot; href=&quot;index.html#contacts&quot;&gt;&lt;svg class=&quot;el-icon&quot; aria-hidden=&quot;true&quot; viewBox=&quot;0 0 24 24&quot;&gt;&lt;path d=&quot;M12 22S4 14 4 9a8 8 0 1 1 16 0c0 5-8 13-8 13ZM15 9a3 3 0 1 1-6 0 3 3 0 1 1 6 0&quot; fill=&quot;none&quot;/&gt;&lt;/svg&gt;Китай-город&lt;/a&gt;&lt;button class=&quot;el-mobile el-btn el-compact el-primary&quot; data-el=&quot;request&quot; &gt;Записаться&lt;/button&gt;&lt;button class=&quot;el-round el-mobile&quot; data-el=&quot;menu&quot; aria-label=&quot;Меню&quot; &gt;&lt;svg class=&quot;el-icon&quot; aria-hidden=&quot;true&quot; viewBox=&quot;0 0 24 24&quot;&gt;&lt;path d=&quot;M3 8h18M3 16h18&quot; fill=&quot;none&quot;/&gt;&lt;/svg&gt;&lt;/button&gt;&lt;/header&gt;</textarea></details>
+<details class="snippet"><summary>Разметка · диалоги · один раз перед закрытием body</summary>
+<textarea aria-label="Код компонента" readonly onclick="this.select()">&lt;dialog id=&quot;request&quot; aria-labelledby=&quot;title-request&quot;&gt;&lt;div class=&quot;el-stack&quot;&gt;&lt;div class=&quot;el-split&quot;&gt;&lt;h2 class=&quot;el-lead&quot; id=&quot;title-request&quot;&gt;Обращение в ELYSIUM&lt;/h2&gt;&lt;button class=&quot;el-round &quot; data-el=&quot;close&quot; aria-label=&quot;Закрыть&quot; &gt;&lt;svg class=&quot;el-icon&quot; aria-hidden=&quot;true&quot; viewBox=&quot;0 0 24 24&quot;&gt;&lt;path d=&quot;M5 5l14 14M19 5 5 19&quot; fill=&quot;none&quot;/&gt;&lt;/svg&gt;&lt;/button&gt;&lt;/div&gt;&lt;strong data-choice-label&gt;&lt;/strong&gt;&lt;label class=&quot;el-field&quot;&gt;Текст для администратора&lt;textarea rows=&quot;4&quot;&gt;&lt;/textarea&gt;&lt;/label&gt;&lt;button class=&quot;el-btn el-primary&quot; data-copy&gt;Скопировать сообщение&lt;/button&gt;&lt;p class=&quot;el-small&quot; role=&quot;status&quot;&gt;&lt;/p&gt;&lt;p class=&quot;el-small&quot;&gt;Демонстрация. Время визита подтверждает администратор. Отправка не подключена.&lt;/p&gt;&lt;/div&gt;&lt;/dialog&gt;&lt;dialog id=&quot;clip&quot; aria-labelledby=&quot;title-clip&quot;&gt;&lt;div class=&quot;el-stack&quot;&gt;&lt;div class=&quot;el-split&quot;&gt;&lt;h2 class=&quot;el-lead&quot; id=&quot;title-clip&quot;&gt;Видеознакомство&lt;/h2&gt;&lt;button class=&quot;el-round &quot; data-el=&quot;close&quot; aria-label=&quot;Закрыть&quot; &gt;&lt;svg class=&quot;el-icon&quot; aria-hidden=&quot;true&quot; viewBox=&quot;0 0 24 24&quot;&gt;&lt;path d=&quot;M5 5l14 14M19 5 5 19&quot; fill=&quot;none&quot;/&gt;&lt;/svg&gt;&lt;/button&gt;&lt;/div&gt;&lt;video hidden controls playsinline style=&quot;width:100%&quot;&gt;&lt;/video&gt;&lt;p&gt;Видео пока недоступно. Фотографии и описание мастера можно посмотреть в профиле.&lt;/p&gt;&lt;/div&gt;&lt;/dialog&gt;&lt;dialog id=&quot;menu&quot; aria-labelledby=&quot;title-menu&quot;&gt;&lt;div class=&quot;el-stack&quot;&gt;&lt;div class=&quot;el-split&quot;&gt;&lt;h2 class=&quot;el-lead&quot; id=&quot;title-menu&quot;&gt;Меню&lt;/h2&gt;&lt;button class=&quot;el-round &quot; data-el=&quot;close&quot; aria-label=&quot;Закрыть&quot; &gt;&lt;svg class=&quot;el-icon&quot; aria-hidden=&quot;true&quot; viewBox=&quot;0 0 24 24&quot;&gt;&lt;path d=&quot;M5 5l14 14M19 5 5 19&quot; fill=&quot;none&quot;/&gt;&lt;/svg&gt;&lt;/button&gt;&lt;/div&gt;&lt;nav class=&quot;el-menu&quot;&gt;&lt;a href=&quot;home.html#masters&quot;&gt;Мастера&lt;/a&gt;&lt;a href=&quot;maria.html#programs&quot;&gt;Программы и цены&lt;/a&gt;&lt;a href=&quot;index.html#space&quot;&gt;Пространство&lt;/a&gt;&lt;a href=&quot;index.html#academy&quot;&gt;Обучение&lt;/a&gt;&lt;a href=&quot;index.html#contacts&quot;&gt;Контакты&lt;/a&gt;&lt;a href=&quot;index.html#four&quot;&gt;В четыре руки&lt;/a&gt;&lt;/nav&gt;&lt;/div&gt;&lt;/dialog&gt;&lt;dialog id=&quot;notice&quot; aria-labelledby=&quot;title-notice&quot;&gt;&lt;div class=&quot;el-stack&quot;&gt;&lt;div class=&quot;el-split&quot;&gt;&lt;h2 class=&quot;el-lead&quot; id=&quot;title-notice&quot;&gt;ELYSIUM&lt;/h2&gt;&lt;button class=&quot;el-round &quot; data-el=&quot;close&quot; aria-label=&quot;Закрыть&quot; &gt;&lt;svg class=&quot;el-icon&quot; aria-hidden=&quot;true&quot; viewBox=&quot;0 0 24 24&quot;&gt;&lt;path d=&quot;M5 5l14 14M19 5 5 19&quot; fill=&quot;none&quot;/&gt;&lt;/svg&gt;&lt;/button&gt;&lt;/div&gt;&lt;p&gt;&lt;/p&gt;&lt;/div&gt;&lt;/dialog&gt;&lt;dialog id=&quot;viewer&quot; aria-labelledby=&quot;title-viewer&quot;&gt;&lt;div class=&quot;el-stack&quot;&gt;&lt;div class=&quot;el-split&quot;&gt;&lt;h2 class=&quot;el-lead&quot; id=&quot;title-viewer&quot;&gt;Галерея&lt;/h2&gt;&lt;button class=&quot;el-round &quot; data-el=&quot;close&quot; aria-label=&quot;Закрыть&quot; &gt;&lt;svg class=&quot;el-icon&quot; aria-hidden=&quot;true&quot; viewBox=&quot;0 0 24 24&quot;&gt;&lt;path d=&quot;M5 5l14 14M19 5 5 19&quot; fill=&quot;none&quot;/&gt;&lt;/svg&gt;&lt;/button&gt;&lt;/div&gt;&lt;figure role=&quot;img&quot;&gt;&lt;/figure&gt;&lt;/div&gt;&lt;/dialog&gt;</textarea></details></section>
+<section id="cards">
+<div class="eyebrow">09 &nbsp; / &nbsp; ELYSIUM</div>
+<h2 class="el-h2">Карточки мастеров</h2><p class="intro el-body">Портрет ведёт в профиль. Кнопка воспроизведения отдельно открывает видео. Отличие каждого мастера помещается в одной короткой подписи.</p>
+<div class="el-people">
+<article class="el-person">
+<div class="el-cover" style="--image:url('assets/trio.png');--pos:.3% 10%;--zoom:303% auto">
+<button class="el-play" data-el="clip" aria-label="Смотреть видео · Мария"><span class="el-round el-glass"><svg class="el-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M6 4L20 12L6 20Z" fill="currentColor"/></svg></span></button></div>
+<h3 class="el-h3"><a class="el-name" href="maria.html" >Мария<svg class="el-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13" fill="none"/></svg></a></h3>
+<div class="el-tag"><svg class="el-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 18c0-3 4-5 9-5s9 2 9 5-18 3-18 0ZM7 10c0-2 3-4 6-4s5 1 5 3-11 4-11 1Z" fill="none"/></svg>Камни и бамбук</div><p class="el-small">Массаж горячими камнями или бамбуковыми палочками.</p></article>
+
+<article class="el-person">
+<div class="el-cover" style="--image:url('assets/trio.png');--pos:50% 0%;--zoom:303% auto">
+<button class="el-play" data-el="clip" aria-label="Смотреть видео · Соня"><span class="el-round el-glass"><svg class="el-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M6 4L20 12L6 20Z" fill="currentColor"/></svg></span></button></div>
+<h3 class="el-h3">
+<button class="el-name" data-el="notice" data-note="Соня · Сила нажатия. Отдельный профиль ещё не подготовлен.">Соня<svg class="el-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13" fill="none"/></svg></button></h3>
+<div class="el-tag"><svg class="el-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M2 12h1M6 8v8M10 4v16M14 7v10M18 9v6M22 12h-1" fill="none"/></svg>Сила нажатия</div><p class="el-small">От мягких движений до глубокого разминания.</p></article>
+
+<article class="el-person">
+<div class="el-cover" style="--image:url('assets/trio.png');--pos:99.7% 10%;--zoom:303% auto">
+<button class="el-play" data-el="clip" aria-label="Смотреть видео · Наталья"><span class="el-round el-glass"><svg class="el-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M6 4L20 12L6 20Z" fill="currentColor"/></svg></span></button></div>
+<h3 class="el-h3">
+<button class="el-name" data-el="notice" data-note="Наталья · В четыре руки. Отдельный профиль ещё не подготовлен.">Наталья<svg class="el-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13" fill="none"/></svg></button></h3>
+<div class="el-tag"><svg class="el-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M15 12a6.5 6.5 0 1 1-13 0 6.5 6.5 0 1 1 13 0ZM22 12a6.5 6.5 0 1 1-13 0 6.5 6.5 0 1 1 13 0Z" fill="none"/></svg>В четыре руки</div><p class="el-small">Расслабляющий массаж только в паре с мастером.</p></article>
+
+<article class="el-person">
+<div class="el-cover" style="--image:url('assets/pair.png');--pos:3% 20%;--zoom:213% auto">
+<button class="el-play" data-el="clip" aria-label="Смотреть видео · Полина"><span class="el-round el-glass"><svg class="el-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M6 4L20 12L6 20Z" fill="currentColor"/></svg></span></button></div>
+<h3 class="el-h3">
+<button class="el-name" data-el="notice" data-note="Полина · После нагрузок. Отдельный профиль ещё не подготовлен.">Полина<svg class="el-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13" fill="none"/></svg></button></h3>
+<div class="el-tag"><svg class="el-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M2 12h5l3-8 4 16 3-8h5" fill="none"/></svg>После нагрузок</div><p class="el-small">Спортивный массаж или расслабляющий сеанс.</p></article>
+
+<article class="el-person">
+<div class="el-cover" style="--image:url('assets/pair.png');--pos:97% 20%;--zoom:213% auto">
+<button class="el-play" data-el="clip" aria-label="Смотреть видео · Настя"><span class="el-round el-glass"><svg class="el-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M6 4L20 12L6 20Z" fill="currentColor"/></svg></span></button></div>
+<h3 class="el-h3">
+<button class="el-name" data-el="notice" data-note="Настя · Всё тело. Отдельный профиль ещё не подготовлен.">Настя<svg class="el-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13" fill="none"/></svg></button></h3>
+<div class="el-tag"><svg class="el-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M2 7q5-4 10 0t10 0M2 12q5-4 10 0t10 0M2 17q5-4 10 0t10 0" fill="none"/></svg>Всё тело</div><p class="el-small">Мягкая проработка спины, шеи, рук и ног.</p></article>
+</div>
+<aside class="el-help"><svg class="mark" viewBox="0 0 48 48" style="stroke:none;fill:currentColor"><path d="M43 6C20 1 3 10 7 20C10 27 23 27 34 21C22 23 13 21 13 17C13 11 27 7 43 6Z"/><path d="M40 12C25 12 17 17 12 22C-6 39 19 53 44 31C20 43 3 35 15 24C22 18 30 16 40 12Z"/><path d="M41 22C31 31 21 35 14 31C19 30 30 28 41 22Z"/></svg>
+<div>
+<h3 class="el-lead">Сложно выбрать?</h3><p class="el-small">Расскажите, какой массаж вам нравится. Мы подберём мастера и программу.</p></div>
+<button class="el-btn el-primary" data-el="request" data-choice="Помогите выбрать мастера">Написать администратору<svg class="el-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13" fill="none"/></svg></button></aside>
+<details class="snippet"><summary>Разметка · каталог с помощью в выборе</summary>
+<textarea aria-label="Код компонента" readonly onclick="this.select()">&lt;section class=&quot;el-block el-catalog&quot; id=&quot;masters&quot;&gt;&lt;div class=&quot;el-split el-title&quot;&gt;&lt;h2 class=&quot;el-h2&quot;&gt;Мастера ELYSIUM&lt;/h2&gt;&lt;p&gt;У каждого мастера свой почерк. Посмотрите короткие видео и выберите, кто вам ближе.&lt;/p&gt;&lt;/div&gt;&lt;div class=&quot;el-people&quot;&gt;&lt;article class=&quot;el-person&quot;&gt;&lt;div class=&quot;el-cover&quot; style=&quot;--image:url(&#x27;assets/trio.png&#x27;);--pos:.3% 10%;--zoom:303% auto&quot;&gt;&lt;button class=&quot;el-play&quot; data-el=&quot;clip&quot; aria-label=&quot;Смотреть видео · Мария&quot;&gt;&lt;span class=&quot;el-round el-glass&quot;&gt;&lt;svg class=&quot;el-icon&quot; aria-hidden=&quot;true&quot; viewBox=&quot;0 0 24 24&quot;&gt;&lt;path d=&quot;M6 4L20 12L6 20Z&quot; fill=&quot;currentColor&quot;/&gt;&lt;/svg&gt;&lt;/span&gt;&lt;/button&gt;&lt;/div&gt;&lt;h3 class=&quot;el-h3&quot;&gt;&lt;a class=&quot;el-name&quot; href=&quot;maria.html&quot; &gt;Мария&lt;svg class=&quot;el-icon&quot; aria-hidden=&quot;true&quot; viewBox=&quot;0 0 24 24&quot;&gt;&lt;path d=&quot;M5 19 19 5M6 5h13v13&quot; fill=&quot;none&quot;/&gt;&lt;/svg&gt;&lt;/a&gt;&lt;/h3&gt;&lt;div class=&quot;el-tag&quot;&gt;&lt;svg class=&quot;el-icon&quot; aria-hidden=&quot;true&quot; viewBox=&quot;0 0 24 24&quot;&gt;&lt;path d=&quot;M3 18c0-3 4-5 9-5s9 2 9 5-18 3-18 0ZM7 10c0-2 3-4 6-4s5 1 5 3-11 4-11 1Z&quot; fill=&quot;none&quot;/&gt;&lt;/svg&gt;Камни и бамбук&lt;/div&gt;&lt;p class=&quot;el-small&quot;&gt;Массаж горячими камнями или бамбуковыми палочками.&lt;/p&gt;&lt;/article&gt;
+&lt;article class=&quot;el-person&quot;&gt;&lt;div class=&quot;el-cover&quot; style=&quot;--image:url(&#x27;assets/trio.png&#x27;);--pos:50% 0%;--zoom:303% auto&quot;&gt;&lt;button class=&quot;el-play&quot; data-el=&quot;clip&quot; aria-label=&quot;Смотреть видео · Соня&quot;&gt;&lt;span class=&quot;el-round el-glass&quot;&gt;&lt;svg class=&quot;el-icon&quot; aria-hidden=&quot;true&quot; viewBox=&quot;0 0 24 24&quot;&gt;&lt;path d=&quot;M6 4L20 12L6 20Z&quot; fill=&quot;currentColor&quot;/&gt;&lt;/svg&gt;&lt;/span&gt;&lt;/button&gt;&lt;/div&gt;&lt;h3 class=&quot;el-h3&quot;&gt;&lt;button class=&quot;el-name&quot; data-el=&quot;notice&quot; data-note=&quot;Соня · Сила нажатия. Отдельный профиль ещё не подготовлен.&quot;&gt;Соня&lt;svg class=&quot;el-icon&quot; aria-hidden=&quot;true&quot; viewBox=&quot;0 0 24 24&quot;&gt;&lt;path d=&quot;M5 19 19 5M6 5h13v13&quot; fill=&quot;none&quot;/&gt;&lt;/svg&gt;&lt;/button&gt;&lt;/h3&gt;&lt;div class=&quot;el-tag&quot;&gt;&lt;svg class=&quot;el-icon&quot; aria-hidden=&quot;true&quot; viewBox=&quot;0 0 24 24&quot;&gt;&lt;path d=&quot;M2 12h1M6 8v8M10 4v16M14 7v10M18 9v6M22 12h-1&quot; fill=&quot;none&quot;/&gt;&lt;/svg&gt;Сила нажатия&lt;/div&gt;&lt;p class=&quot;el-small&quot;&gt;От мягких движений до глубокого разминания.&lt;/p&gt;&lt;/article&gt;
+&lt;article class=&quot;el-person&quot;&gt;&lt;div class=&quot;el-cover&quot; style=&quot;--image:url(&#x27;assets/trio.png&#x27;);--pos:99.7% 10%;--zoom:303% auto&quot;&gt;&lt;button class=&quot;el-play&quot; data-el=&quot;clip&quot; aria-label=&quot;Смотреть видео · Наталья&quot;&gt;&lt;span class=&quot;el-round el-glass&quot;&gt;&lt;svg class=&quot;el-icon&quot; aria-hidden=&quot;true&quot; viewBox=&quot;0 0 24 24&quot;&gt;&lt;path d=&quot;M6 4L20 12L6 20Z&quot; fill=&quot;currentColor&quot;/&gt;&lt;/svg&gt;&lt;/span&gt;&lt;/button&gt;&lt;/div&gt;&lt;h3 class=&quot;el-h3&quot;&gt;&lt;button class=&quot;el-name&quot; data-el=&quot;notice&quot; data-note=&quot;Наталья · В четыре руки. Отдельный профиль ещё не подготовлен.&quot;&gt;Наталья&lt;svg class=&quot;el-icon&quot; aria-hidden=&quot;true&quot; viewBox=&quot;0 0 24 24&quot;&gt;&lt;path d=&quot;M5 19 19 5M6 5h13v13&quot; fill=&quot;none&quot;/&gt;&lt;/svg&gt;&lt;/button&gt;&lt;/h3&gt;&lt;div class=&quot;el-tag&quot;&gt;&lt;svg class=&quot;el-icon&quot; aria-hidden=&quot;true&quot; viewBox=&quot;0 0 24 24&quot;&gt;&lt;path d=&quot;M15 12a6.5 6.5 0 1 1-13 0 6.5 6.5 0 1 1 13 0ZM22 12a6.5 6.5 0 1 1-13 0 6.5 6.5 0 1 1 13 0Z&quot; fill=&quot;none&quot;/&gt;&lt;/svg&gt;В четыре руки&lt;/div&gt;&lt;p class=&quot;el-small&quot;&gt;Расслабляющий массаж только в паре с мастером.&lt;/p&gt;&lt;/article&gt;
+&lt;article class=&quot;el-person&quot;&gt;&lt;div class=&quot;el-cover&quot; style=&quot;--image:url(&#x27;assets/pair.png&#x27;);--pos:3% 20%;--zoom:213% auto&quot;&gt;&lt;button class=&quot;el-play&quot; data-el=&quot;clip&quot; aria-label=&quot;Смотреть видео · Полина&quot;&gt;&lt;span class=&quot;el-round el-glass&quot;&gt;&lt;svg class=&quot;el-icon&quot; aria-hidden=&quot;true&quot; viewBox=&quot;0 0 24 24&quot;&gt;&lt;path d=&quot;M6 4L20 12L6 20Z&quot; fill=&quot;currentColor&quot;/&gt;&lt;/svg&gt;&lt;/span&gt;&lt;/button&gt;&lt;/div&gt;&lt;h3 class=&quot;el-h3&quot;&gt;&lt;button class=&quot;el-name&quot; data-el=&quot;notice&quot; data-note=&quot;Полина · После нагрузок. Отдельный профиль ещё не подготовлен.&quot;&gt;Полина&lt;svg class=&quot;el-icon&quot; aria-hidden=&quot;true&quot; viewBox=&quot;0 0 24 24&quot;&gt;&lt;path d=&quot;M5 19 19 5M6 5h13v13&quot; fill=&quot;none&quot;/&gt;&lt;/svg&gt;&lt;/button&gt;&lt;/h3&gt;&lt;div class=&quot;el-tag&quot;&gt;&lt;svg class=&quot;el-icon&quot; aria-hidden=&quot;true&quot; viewBox=&quot;0 0 24 24&quot;&gt;&lt;path d=&quot;M2 12h5l3-8 4 16 3-8h5&quot; fill=&quot;none&quot;/&gt;&lt;/svg&gt;После нагрузок&lt;/div&gt;&lt;p class=&quot;el-small&quot;&gt;Спортивный массаж или расслабляющий сеанс.&lt;/p&gt;&lt;/article&gt;
+&lt;article class=&quot;el-person&quot;&gt;&lt;div class=&quot;el-cover&quot; style=&quot;--image:url(&#x27;assets/pair.png&#x27;);--pos:97% 20%;--zoom:213% auto&quot;&gt;&lt;button class=&quot;el-play&quot; data-el=&quot;clip&quot; aria-label=&quot;Смотреть видео · Настя&quot;&gt;&lt;span class=&quot;el-round el-glass&quot;&gt;&lt;svg class=&quot;el-icon&quot; aria-hidden=&quot;true&quot; viewBox=&quot;0 0 24 24&quot;&gt;&lt;path d=&quot;M6 4L20 12L6 20Z&quot; fill=&quot;currentColor&quot;/&gt;&lt;/svg&gt;&lt;/span&gt;&lt;/button&gt;&lt;/div&gt;&lt;h3 class=&quot;el-h3&quot;&gt;&lt;button class=&quot;el-name&quot; data-el=&quot;notice&quot; data-note=&quot;Настя · Всё тело. Отдельный профиль ещё не подготовлен.&quot;&gt;Настя&lt;svg class=&quot;el-icon&quot; aria-hidden=&quot;true&quot; viewBox=&quot;0 0 24 24&quot;&gt;&lt;path d=&quot;M5 19 19 5M6 5h13v13&quot; fill=&quot;none&quot;/&gt;&lt;/svg&gt;&lt;/button&gt;&lt;/h3&gt;&lt;div class=&quot;el-tag&quot;&gt;&lt;svg class=&quot;el-icon&quot; aria-hidden=&quot;true&quot; viewBox=&quot;0 0 24 24&quot;&gt;&lt;path d=&quot;M2 7q5-4 10 0t10 0M2 12q5-4 10 0t10 0M2 17q5-4 10 0t10 0&quot; fill=&quot;none&quot;/&gt;&lt;/svg&gt;Всё тело&lt;/div&gt;&lt;p class=&quot;el-small&quot;&gt;Мягкая проработка спины, шеи, рук и ног.&lt;/p&gt;&lt;/article&gt;
+&lt;/div&gt;&lt;aside class=&quot;el-help&quot;&gt;&lt;svg class=&quot;mark&quot; viewBox=&quot;0 0 48 48&quot; style=&quot;stroke:none;fill:currentColor&quot;&gt;&lt;path d=&quot;M43 6C20 1 3 10 7 20C10 27 23 27 34 21C22 23 13 21 13 17C13 11 27 7 43 6Z&quot;/&gt;&lt;path d=&quot;M40 12C25 12 17 17 12 22C-6 39 19 53 44 31C20 43 3 35 15 24C22 18 30 16 40 12Z&quot;/&gt;&lt;path d=&quot;M41 22C31 31 21 35 14 31C19 30 30 28 41 22Z&quot;/&gt;&lt;/svg&gt;&lt;div&gt;&lt;h3 class=&quot;el-lead&quot;&gt;Сложно выбрать?&lt;/h3&gt;&lt;p class=&quot;el-small&quot;&gt;Расскажите, какой массаж вам нравится. Мы подберём мастера и программу.&lt;/p&gt;&lt;/div&gt;&lt;button class=&quot;el-btn el-primary&quot; data-el=&quot;request&quot; data-choice=&quot;Помогите выбрать мастера&quot;&gt;Написать администратору&lt;svg class=&quot;el-icon&quot; aria-hidden=&quot;true&quot; viewBox=&quot;0 0 24 24&quot;&gt;&lt;path d=&quot;M5 19 19 5M6 5h13v13&quot; fill=&quot;none&quot;/&gt;&lt;/svg&gt;&lt;/button&gt;&lt;/aside&gt;&lt;/section&gt;</textarea></details></section>
+<section id="services">
+<div class="eyebrow">10 &nbsp; / &nbsp; ELYSIUM</div>
+<h2 class="el-h2">Карточки программ</h2><p class="intro el-body">Три предметных кадра из первой версии. Ощущение раскрываем в описании. В обращение передаём мастера, название, цену и длительность.</p>
+<div class="el-services">
+<article class="el-service">
+<div class="el-shot" style="--image:url('assets/spa.png');--pos:.3% 49%;--zoom:303% auto"></div>
+<h3 class="el-h3">Расслабляющий массаж</h3><p class="el-small">Если хочется замедлиться. Плавные движения ладоней чередуются с разминанием уставших мышц.</p>
+<div class="el-price"><span>9 500 ₽ · 60 мин</span>
+<button class="el-link" data-el="request" aria-label="Записаться · Расслабляющий массаж" data-choice="Хочу записаться к Маше на программу «Расслабляющий массаж», 60 минут за 9 500 ₽">Записаться<svg class="el-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13" fill="none"/></svg></button></div></article>
+<article class="el-service">
+<div class="el-shot" style="--image:url('assets/spa.png');--pos:50% 58%;--zoom:303% auto"></div>
+<h3 class="el-h3">Креольский массаж</h3><p class="el-small">Если вам нравится чёткий ритм. Маша прокатывает бамбуковые палочки по телу и легко постукивает ими.</p>
+<div class="el-price"><span>9 500 ₽ · 60 мин</span>
+<button class="el-link" data-el="request" aria-label="Записаться · Креольский массаж" data-choice="Хочу записаться к Маше на программу «Креольский массаж», 60 минут за 9 500 ₽">Записаться<svg class="el-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13" fill="none"/></svg></button></div></article>
+<article class="el-service">
+<div class="el-shot" style="--image:url('assets/spa.png');--pos:99.7% 35%;--zoom:303% auto"></div>
+<h3 class="el-h3">Массаж горячими камнями</h3><p class="el-small">Если хочется согреться. Маша сочетает ручной массаж с плавными движениями тёплых камней по телу.</p>
+<div class="el-price"><span>9 500 ₽ · 60 мин</span>
+<button class="el-link" data-el="request" aria-label="Записаться · Массаж горячими камнями" data-choice="Хочу записаться к Маше на программу «Массаж горячими камнями», 60 минут за 9 500 ₽">Записаться<svg class="el-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13" fill="none"/></svg></button></div></article></div>
+<details class="snippet"><summary>Разметка · программа</summary>
+<textarea aria-label="Код компонента" readonly onclick="this.select()">&lt;article class=&quot;el-service&quot;&gt;&lt;div class=&quot;el-shot&quot; style=&quot;--image:url(&#x27;assets/spa.png&#x27;);--pos:.3% 49%;--zoom:303% auto&quot;&gt;&lt;/div&gt;&lt;h3 class=&quot;el-h3&quot;&gt;Расслабляющий массаж&lt;/h3&gt;&lt;p class=&quot;el-small&quot;&gt;Если хочется замедлиться. Плавные движения ладоней чередуются с разминанием уставших мышц.&lt;/p&gt;&lt;div class=&quot;el-price&quot;&gt;&lt;span&gt;9 500 ₽ · 60 мин&lt;/span&gt;&lt;button class=&quot;el-link&quot; data-el=&quot;request&quot; aria-label=&quot;Записаться · Расслабляющий массаж&quot; data-choice=&quot;Хочу записаться к Маше на программу «Расслабляющий массаж», 60 минут за 9 500 ₽&quot;&gt;Записаться&lt;svg class=&quot;el-icon&quot; aria-hidden=&quot;true&quot; viewBox=&quot;0 0 24 24&quot;&gt;&lt;path d=&quot;M5 19 19 5M6 5h13v13&quot; fill=&quot;none&quot;/&gt;&lt;/svg&gt;&lt;/button&gt;&lt;/div&gt;&lt;/article&gt;</textarea></details>
+<details class="snippet"><summary>Разметка · секция программ</summary>
+<textarea aria-label="Код компонента" readonly onclick="this.select()">&lt;section class=&quot;el-block&quot; id=&quot;programs&quot;&gt;&lt;div class=&quot;el-split el-title&quot;&gt;&lt;h2 class=&quot;el-h2&quot;&gt;Массаж у Маши&lt;/h2&gt;&lt;p&gt;Заложите на визит 1 час 15 минут.&lt;br&gt;Время на душ уже входит в стоимость.&lt;/p&gt;&lt;/div&gt;&lt;div class=&quot;el-services&quot;&gt;&lt;article class=&quot;el-service&quot;&gt;&lt;div class=&quot;el-shot&quot; style=&quot;--image:url(&#x27;assets/spa.png&#x27;);--pos:.3% 49%;--zoom:303% auto&quot;&gt;&lt;/div&gt;&lt;h3 class=&quot;el-h3&quot;&gt;Расслабляющий массаж&lt;/h3&gt;&lt;p class=&quot;el-small&quot;&gt;Если хочется замедлиться. Плавные движения ладоней чередуются с разминанием уставших мышц.&lt;/p&gt;&lt;div class=&quot;el-price&quot;&gt;&lt;span&gt;9 500 ₽ · 60 мин&lt;/span&gt;&lt;button class=&quot;el-link&quot; data-el=&quot;request&quot; aria-label=&quot;Записаться · Расслабляющий массаж&quot; data-choice=&quot;Хочу записаться к Маше на программу «Расслабляющий массаж», 60 минут за 9 500 ₽&quot;&gt;Записаться&lt;svg class=&quot;el-icon&quot; aria-hidden=&quot;true&quot; viewBox=&quot;0 0 24 24&quot;&gt;&lt;path d=&quot;M5 19 19 5M6 5h13v13&quot; fill=&quot;none&quot;/&gt;&lt;/svg&gt;&lt;/button&gt;&lt;/div&gt;&lt;/article&gt;&lt;article class=&quot;el-service&quot;&gt;&lt;div class=&quot;el-shot&quot; style=&quot;--image:url(&#x27;assets/spa.png&#x27;);--pos:50% 58%;--zoom:303% auto&quot;&gt;&lt;/div&gt;&lt;h3 class=&quot;el-h3&quot;&gt;Креольский массаж&lt;/h3&gt;&lt;p class=&quot;el-small&quot;&gt;Если вам нравится чёткий ритм. Маша прокатывает бамбуковые палочки по телу и легко постукивает ими.&lt;/p&gt;&lt;div class=&quot;el-price&quot;&gt;&lt;span&gt;9 500 ₽ · 60 мин&lt;/span&gt;&lt;button class=&quot;el-link&quot; data-el=&quot;request&quot; aria-label=&quot;Записаться · Креольский массаж&quot; data-choice=&quot;Хочу записаться к Маше на программу «Креольский массаж», 60 минут за 9 500 ₽&quot;&gt;Записаться&lt;svg class=&quot;el-icon&quot; aria-hidden=&quot;true&quot; viewBox=&quot;0 0 24 24&quot;&gt;&lt;path d=&quot;M5 19 19 5M6 5h13v13&quot; fill=&quot;none&quot;/&gt;&lt;/svg&gt;&lt;/button&gt;&lt;/div&gt;&lt;/article&gt;&lt;article class=&quot;el-service&quot;&gt;&lt;div class=&quot;el-shot&quot; style=&quot;--image:url(&#x27;assets/spa.png&#x27;);--pos:99.7% 35%;--zoom:303% auto&quot;&gt;&lt;/div&gt;&lt;h3 class=&quot;el-h3&quot;&gt;Массаж горячими камнями&lt;/h3&gt;&lt;p class=&quot;el-small&quot;&gt;Если хочется согреться. Маша сочетает ручной массаж с плавными движениями тёплых камней по телу.&lt;/p&gt;&lt;div class=&quot;el-price&quot;&gt;&lt;span&gt;9 500 ₽ · 60 мин&lt;/span&gt;&lt;button class=&quot;el-link&quot; data-el=&quot;request&quot; aria-label=&quot;Записаться · Массаж горячими камнями&quot; data-choice=&quot;Хочу записаться к Маше на программу «Массаж горячими камнями», 60 минут за 9 500 ₽&quot;&gt;Записаться&lt;svg class=&quot;el-icon&quot; aria-hidden=&quot;true&quot; viewBox=&quot;0 0 24 24&quot;&gt;&lt;path d=&quot;M5 19 19 5M6 5h13v13&quot; fill=&quot;none&quot;/&gt;&lt;/svg&gt;&lt;/button&gt;&lt;/div&gt;&lt;/article&gt;&lt;/div&gt;&lt;aside class=&quot;el-help&quot;&gt;&lt;svg class=&quot;mark&quot; viewBox=&quot;0 0 48 48&quot; style=&quot;stroke:none;fill:currentColor&quot;&gt;&lt;path d=&quot;M43 6C20 1 3 10 7 20C10 27 23 27 34 21C22 23 13 21 13 17C13 11 27 7 43 6Z&quot;/&gt;&lt;path d=&quot;M40 12C25 12 17 17 12 22C-6 39 19 53 44 31C20 43 3 35 15 24C22 18 30 16 40 12Z&quot;/&gt;&lt;path d=&quot;M41 22C31 31 21 35 14 31C19 30 30 28 41 22Z&quot;/&gt;&lt;/svg&gt;&lt;div&gt;&lt;h3 class=&quot;el-lead&quot;&gt;Хотите узнать о Маше больше?&lt;/h3&gt;&lt;p class=&quot;el-small&quot;&gt;Попросите администратора прислать отзывы о Маше или помочь с выбором массажа.&lt;/p&gt;&lt;/div&gt;&lt;button class=&quot;el-btn el-primary&quot; data-el=&quot;request&quot; data-choice=&quot;Хочу узнать больше о Маше&quot;&gt;Написать администратору&lt;svg class=&quot;el-icon&quot; aria-hidden=&quot;true&quot; viewBox=&quot;0 0 24 24&quot;&gt;&lt;path d=&quot;M5 19 19 5M6 5h13v13&quot; fill=&quot;none&quot;/&gt;&lt;/svg&gt;&lt;/button&gt;&lt;/aside&gt;&lt;/section&gt;</textarea></details></section>
+<section id="gallery">
+<div class="eyebrow">11 &nbsp; / &nbsp; ELYSIUM</div>
+<h2 class="el-h2">Профиль и медиагалерея</h2><p class="intro el-body">В галерее работают нажатия, свайпы и стрелки клавиатуры. Контур показывает выбранный кадр. Кнопка увеличения открывает просмотр.</p>
+<div class="pairing">
+<div data-el-gallery>
+<div role="group" aria-label="Портрет Маши" class="el-cover el-mainpic" style="--image:url('assets/trio.png');--pos:.3% 10%;--zoom:303% auto">
+<button class="el-round el-glass el-zoom" data-el="viewer" aria-label="Увеличить" ><svg class="el-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 10V4h6M14 4h6v6M4 14v6h6M14 20h6v-6" fill="none"/></svg></button>
+<button class="el-play" data-el="clip"><span class="el-round el-glass"><svg class="el-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M6 4L20 12L6 20Z" fill="currentColor"/></svg></span>Видеознакомство</button></div>
+<div class="el-thumbs">
+<button class="el-thumb" style="--image:url('assets/trio.png');--pos:.3% 10%;--zoom:303% auto" aria-pressed="true" aria-label="Портрет Маши"></button>
+<button class="el-thumb" style="--image:url('assets/maria-0.png')" aria-pressed="false" aria-label="Маша в кабинете"></button>
+<button class="el-thumb" style="--image:url('assets/maria-2.png')" aria-pressed="false" aria-label="Маша у зеркала"></button>
+<button class="el-thumb" style="--image:url('assets/maria-1.png')" aria-pressed="false" aria-label="У массажного стола"></button></div></div>
+<div class="el-stack">
+<h3 class="el-h3">Особенности мастера</h3>
+<dl class="el-facts">
+<div><dt style="display:contents"><svg class="el-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M2 12h1M6 8v8M10 4v16M14 7v10M18 9v6M22 12h-1" fill="none"/></svg><span>Сила нажатия</span></dt><dd>От мягкой до интенсивной</dd></div>
+<div><dt style="display:contents"><svg class="el-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 18c0-3 4-5 9-5s9 2 9 5-18 3-18 0ZM7 10c0-2 3-4 6-4s5 1 5 3-11 4-11 1Z" fill="none"/></svg><span>Особые техники</span></dt><dd>Горячие камни и бамбук</dd></div>
+<div><dt style="display:contents"><svg class="el-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M20 15A9 9 0 0 1 9 3a9 9 0 1 0 11 12ZM17 3v6M14 6h6" fill="none"/></svg><span>Общение</span></dt><dd>Можно отдыхать в тишине</dd></div></dl>
+<button class="el-btn el-primary" data-el="request" data-choice="Хочу записаться к Маше">Записаться к Маше<svg class="el-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13" fill="none"/></svg></button><a class="el-link" href="maria.html" >Профиль целиком<svg class="el-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13" fill="none"/></svg></a>
+<div class="el-note">Основной портрет концептуальный. Три других кадра взяты из публикации Маши. Для запуска замените миниатюры оригиналами.</div></div></div>
+<details class="snippet"><summary>Разметка · профиль</summary>
+<textarea aria-label="Код компонента" readonly onclick="this.select()">&lt;a href=&quot;home.html#masters&quot; class=&quot;el-link el-quiet el-back&quot;&gt;&lt;svg class=&quot;el-icon&quot; aria-hidden=&quot;true&quot; viewBox=&quot;0 0 24 24&quot;&gt;&lt;path d=&quot;M21 12H3m7-7-7 7 7 7&quot; fill=&quot;none&quot;/&gt;&lt;/svg&gt;Все мастера&lt;/a&gt;
+&lt;section class=&quot;el-profile&quot;&gt;&lt;div data-el-gallery&gt;&lt;div role=&quot;group&quot; aria-label=&quot;Портрет Маши&quot; class=&quot;el-cover el-mainpic&quot; style=&quot;--image:url(&#x27;assets/trio.png&#x27;);--pos:.3% 10%;--zoom:303% auto&quot;&gt;&lt;button class=&quot;el-round el-glass el-zoom&quot; data-el=&quot;viewer&quot; aria-label=&quot;Увеличить&quot; &gt;&lt;svg class=&quot;el-icon&quot; aria-hidden=&quot;true&quot; viewBox=&quot;0 0 24 24&quot;&gt;&lt;path d=&quot;M4 10V4h6M14 4h6v6M4 14v6h6M14 20h6v-6&quot; fill=&quot;none&quot;/&gt;&lt;/svg&gt;&lt;/button&gt;&lt;button class=&quot;el-play&quot; data-el=&quot;clip&quot;&gt;&lt;span class=&quot;el-round el-glass&quot;&gt;&lt;svg class=&quot;el-icon&quot; aria-hidden=&quot;true&quot; viewBox=&quot;0 0 24 24&quot;&gt;&lt;path d=&quot;M6 4L20 12L6 20Z&quot; fill=&quot;currentColor&quot;/&gt;&lt;/svg&gt;&lt;/span&gt;Видеознакомство&lt;/button&gt;&lt;/div&gt;&lt;div class=&quot;el-thumbs&quot;&gt;&lt;button class=&quot;el-thumb&quot; style=&quot;--image:url(&#x27;assets/trio.png&#x27;);--pos:.3% 10%;--zoom:303% auto&quot; aria-pressed=&quot;true&quot; aria-label=&quot;Портрет Маши&quot;&gt;&lt;/button&gt;&lt;button class=&quot;el-thumb&quot; style=&quot;--image:url(&#x27;assets/maria-0.png&#x27;)&quot; aria-pressed=&quot;false&quot; aria-label=&quot;Маша в кабинете&quot;&gt;&lt;/button&gt;&lt;button class=&quot;el-thumb&quot; style=&quot;--image:url(&#x27;assets/maria-2.png&#x27;)&quot; aria-pressed=&quot;false&quot; aria-label=&quot;Маша у зеркала&quot;&gt;&lt;/button&gt;&lt;button class=&quot;el-thumb&quot; style=&quot;--image:url(&#x27;assets/maria-1.png&#x27;)&quot; aria-pressed=&quot;false&quot; aria-label=&quot;У массажного стола&quot;&gt;&lt;/button&gt;&lt;/div&gt;&lt;/div&gt;&lt;div&gt;&lt;div class=&quot;el-lead&quot;&gt;Мастер массажа&lt;/div&gt;&lt;h1 class=&quot;el-display&quot;&gt;Мария&lt;/h1&gt;&lt;div class=&quot;el-quote&quot;&gt;«Мне хочется, чтобы у меня вам было спокойно и комфортно»&lt;/div&gt;&lt;p class=&quot;el-body&quot;&gt;Перед сеансом обсудим, где вы чувствуете напряжение и&amp;nbsp;каким зонам уделить больше внимания. Если захочется помягче или посильнее, скажите мне в любой момент.&lt;/p&gt;&lt;dl class=&quot;el-facts&quot;&gt;&lt;div&gt;&lt;dt style=&quot;display:contents&quot;&gt;&lt;svg class=&quot;el-icon&quot; aria-hidden=&quot;true&quot; viewBox=&quot;0 0 24 24&quot;&gt;&lt;path d=&quot;M2 12h1M6 8v8M10 4v16M14 7v10M18 9v6M22 12h-1&quot; fill=&quot;none&quot;/&gt;&lt;/svg&gt;&lt;span&gt;Сила нажатия&lt;/span&gt;&lt;/dt&gt;&lt;dd&gt;От мягкой до интенсивной&lt;/dd&gt;&lt;/div&gt;&lt;div&gt;&lt;dt style=&quot;display:contents&quot;&gt;&lt;svg class=&quot;el-icon&quot; aria-hidden=&quot;true&quot; viewBox=&quot;0 0 24 24&quot;&gt;&lt;path d=&quot;M3 18c0-3 4-5 9-5s9 2 9 5-18 3-18 0ZM7 10c0-2 3-4 6-4s5 1 5 3-11 4-11 1Z&quot; fill=&quot;none&quot;/&gt;&lt;/svg&gt;&lt;span&gt;Особые техники&lt;/span&gt;&lt;/dt&gt;&lt;dd&gt;Горячие камни и бамбук&lt;/dd&gt;&lt;/div&gt;&lt;div&gt;&lt;dt style=&quot;display:contents&quot;&gt;&lt;svg class=&quot;el-icon&quot; aria-hidden=&quot;true&quot; viewBox=&quot;0 0 24 24&quot;&gt;&lt;path d=&quot;M20 15A9 9 0 0 1 9 3a9 9 0 1 0 11 12ZM17 3v6M14 6h6&quot; fill=&quot;none&quot;/&gt;&lt;/svg&gt;&lt;span&gt;Общение&lt;/span&gt;&lt;/dt&gt;&lt;dd&gt;Можно отдыхать в тишине&lt;/dd&gt;&lt;/div&gt;&lt;/dl&gt;
+&lt;div class=&quot;el-row el-total&quot;&gt;&lt;b class=&quot;el-h3&quot;&gt;9 500 ₽&lt;/b&gt;&lt;span&gt;60 минут массажа + 15 минут на душ&lt;/span&gt;&lt;/div&gt;&lt;div class=&quot;el-actions&quot;&gt;&lt;button class=&quot;el-btn el-primary&quot; data-el=&quot;request&quot; data-choice=&quot;Хочу записаться к Маше&quot;&gt;Записаться к Маше&lt;svg class=&quot;el-icon&quot; aria-hidden=&quot;true&quot; viewBox=&quot;0 0 24 24&quot;&gt;&lt;path d=&quot;M5 19 19 5M6 5h13v13&quot; fill=&quot;none&quot;/&gt;&lt;/svg&gt;&lt;/button&gt;&lt;a class=&quot;el-btn&quot; href=&quot;#programs&quot; &gt;Выбрать массаж&lt;svg class=&quot;el-icon&quot; aria-hidden=&quot;true&quot; viewBox=&quot;0 0 24 24&quot;&gt;&lt;path d=&quot;M12 3v18m-7-7 7 7 7-7&quot; fill=&quot;none&quot;/&gt;&lt;/svg&gt;&lt;/a&gt;&lt;/div&gt;&lt;/div&gt;&lt;/section&gt;</textarea></details>
+<details class="snippet"><summary>Разметка · другие мастера</summary>
+<textarea aria-label="Код компонента" readonly onclick="this.select()">&lt;section class=&quot;el-block&quot;&gt;&lt;h2 class=&quot;el-h2 el-title&quot;&gt;Другие мастера ELYSIUM&lt;/h2&gt;&lt;div class=&quot;el-others&quot;&gt;&lt;article class=&quot;el-person&quot;&gt;&lt;div class=&quot;el-cover&quot; style=&quot;--image:url(&#x27;assets/trio.png&#x27;);--pos:50% 0%;--zoom:303% auto&quot;&gt;&lt;/div&gt;&lt;h3 class=&quot;el-h3&quot;&gt;&lt;button class=&quot;el-name&quot; data-el=&quot;notice&quot; data-note=&quot;Соня · Сила нажатия. Отдельный профиль ещё не подготовлен.&quot;&gt;Соня&lt;svg class=&quot;el-icon&quot; aria-hidden=&quot;true&quot; viewBox=&quot;0 0 24 24&quot;&gt;&lt;path d=&quot;M5 19 19 5M6 5h13v13&quot; fill=&quot;none&quot;/&gt;&lt;/svg&gt;&lt;/button&gt;&lt;/h3&gt;&lt;p class=&quot;el-small&quot;&gt;От мягких движений до глубокого разминания.&lt;/p&gt;&lt;/article&gt;
+&lt;article class=&quot;el-person&quot;&gt;&lt;div class=&quot;el-cover&quot; style=&quot;--image:url(&#x27;assets/trio.png&#x27;);--pos:99.7% 10%;--zoom:303% auto&quot;&gt;&lt;/div&gt;&lt;h3 class=&quot;el-h3&quot;&gt;&lt;button class=&quot;el-name&quot; data-el=&quot;notice&quot; data-note=&quot;Наталья · В четыре руки. Отдельный профиль ещё не подготовлен.&quot;&gt;Наталья&lt;svg class=&quot;el-icon&quot; aria-hidden=&quot;true&quot; viewBox=&quot;0 0 24 24&quot;&gt;&lt;path d=&quot;M5 19 19 5M6 5h13v13&quot; fill=&quot;none&quot;/&gt;&lt;/svg&gt;&lt;/button&gt;&lt;/h3&gt;&lt;p class=&quot;el-small&quot;&gt;Расслабляющий массаж только в паре с мастером.&lt;/p&gt;&lt;/article&gt;
+&lt;article class=&quot;el-person&quot;&gt;&lt;div class=&quot;el-cover&quot; style=&quot;--image:url(&#x27;assets/pair.png&#x27;);--pos:3% 20%;--zoom:213% auto&quot;&gt;&lt;/div&gt;&lt;h3 class=&quot;el-h3&quot;&gt;&lt;button class=&quot;el-name&quot; data-el=&quot;notice&quot; data-note=&quot;Полина · После нагрузок. Отдельный профиль ещё не подготовлен.&quot;&gt;Полина&lt;svg class=&quot;el-icon&quot; aria-hidden=&quot;true&quot; viewBox=&quot;0 0 24 24&quot;&gt;&lt;path d=&quot;M5 19 19 5M6 5h13v13&quot; fill=&quot;none&quot;/&gt;&lt;/svg&gt;&lt;/button&gt;&lt;/h3&gt;&lt;p class=&quot;el-small&quot;&gt;Спортивный массаж или расслабляющий сеанс.&lt;/p&gt;&lt;/article&gt;
+&lt;article class=&quot;el-person&quot;&gt;&lt;div class=&quot;el-cover&quot; style=&quot;--image:url(&#x27;assets/pair.png&#x27;);--pos:97% 20%;--zoom:213% auto&quot;&gt;&lt;/div&gt;&lt;h3 class=&quot;el-h3&quot;&gt;&lt;button class=&quot;el-name&quot; data-el=&quot;notice&quot; data-note=&quot;Настя · Всё тело. Отдельный профиль ещё не подготовлен.&quot;&gt;Настя&lt;svg class=&quot;el-icon&quot; aria-hidden=&quot;true&quot; viewBox=&quot;0 0 24 24&quot;&gt;&lt;path d=&quot;M5 19 19 5M6 5h13v13&quot; fill=&quot;none&quot;/&gt;&lt;/svg&gt;&lt;/button&gt;&lt;/h3&gt;&lt;p class=&quot;el-small&quot;&gt;Мягкая проработка спины, шеи, рук и ног.&lt;/p&gt;&lt;/article&gt;
+&lt;/div&gt;&lt;/section&gt;</textarea></details>
+<details class="snippet"><summary>Разметка · хиро</summary>
+<textarea aria-label="Код компонента" readonly onclick="this.select()">&lt;section class=&quot;el-hero&quot;&gt;&lt;div class=&quot;el-scene&quot;&gt;&lt;/div&gt;&lt;div class=&quot;el-copy&quot;&gt;&lt;div class=&quot;el-lead&quot;&gt;Студия массажа в центре Москвы&lt;/div&gt;&lt;h1 class=&quot;el-h1&quot;&gt;Эстетика в&amp;nbsp;каждом&lt;br&gt;прикосновении&lt;/h1&gt;&lt;p class=&quot;el-body&quot;&gt;60 или 90 минут для себя. Темп и&amp;nbsp;силу нажатия вы&amp;nbsp;выбираете вместе с&amp;nbsp;мастером.&lt;/p&gt;&lt;/div&gt;
+&lt;div class=&quot;el-actions&quot;&gt;&lt;button class=&quot;el-btn el-primary&quot; data-el=&quot;request&quot; &gt;Записаться&lt;svg class=&quot;el-icon&quot; aria-hidden=&quot;true&quot; viewBox=&quot;0 0 24 24&quot;&gt;&lt;path d=&quot;M5 19 19 5M6 5h13v13&quot; fill=&quot;none&quot;/&gt;&lt;/svg&gt;&lt;/button&gt;&lt;a class=&quot;el-btn&quot; href=&quot;maria.html#programs&quot; &gt;Программы и цены&lt;/a&gt;&lt;/div&gt;&lt;a class=&quot;el-link el-quiet el-next&quot; href=&quot;#masters&quot;&gt;&lt;span class=&quot;el-round&quot;&gt;&lt;svg class=&quot;el-icon&quot; aria-hidden=&quot;true&quot; viewBox=&quot;0 0 24 24&quot;&gt;&lt;path d=&quot;M12 3v18m-7-7 7 7 7-7&quot; fill=&quot;none&quot;/&gt;&lt;/svg&gt;&lt;/span&gt;Выбрать мастера&lt;/a&gt;&lt;/section&gt;</textarea></details></section>
+<section id="patterns">
+<div class="eyebrow">12 &nbsp; / &nbsp; ELYSIUM</div>
+<h2 class="el-h2">Расширение сайта</h2><p class="intro el-body">Варианты на той же сетке для следующих страниц. Используйте после проверки контента. Здесь показаны композиции и действия, данные о курсах и расписании ещё нужны.</p>
+<div class="pairing">
+<div id="space" class="theater el-stack">
+<h3 class="el-h3">Пространство ELYSIUM</h3><p>Посмотрите, как проходит подготовка к сеансу.</p>
+<div class="el-row">
+<button class="el-round el-glass" data-el="clip" aria-label="Смотреть" ><svg class="el-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M6 4L20 12L6 20Z" fill="currentColor"/></svg></button>
+<button class="el-round el-glass" data-el="toggle" aria-label="Звук" aria-pressed="false"><svg class="el-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 9h4l5-5v16l-5-5H3ZM16 8q4 4 0 8M19 5q7 7 0 14" fill="none"/></svg></button></div></div>
+<div class="el-stack example" id="academy"><span class="eyebrow">ELYSIUM Academy</span>
+<h3 class="el-h3">Обучение массажу</h3><p>Уточните формат занятий, даты и программу у преподавателя.</p>
+<button class="el-btn el-primary" data-el="request" data-choice="Хочу узнать о программах ELYSIUM Academy">Узнать об обучении<svg class="el-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13" fill="none"/></svg></button></div>
+<div class="el-stack example" id="four">
+<div class="el-tag"><svg class="el-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M15 12a6.5 6.5 0 1 1-13 0 6.5 6.5 0 1 1 13 0ZM22 12a6.5 6.5 0 1 1-13 0 6.5 6.5 0 1 1 13 0Z" fill="none"/></svg>Два мастера</div>
+<h3 class="el-h3">Массаж в четыре руки</h3><p>Два мастера работают одновременно. Состав пары уточнит администратор.</p>
+<button class="el-btn" data-el="request" data-choice="Хочу узнать о массаже в четыре руки">Подобрать пару<svg class="el-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13" fill="none"/></svg></button></div>
+<div class="el-stack example" id="contacts">
+<div class="el-tag"><svg class="el-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 22S4 14 4 9a8 8 0 1 1 16 0c0 5-8 13-8 13ZM15 9a3 3 0 1 1-6 0 3 3 0 1 1 6 0" fill="none"/></svg>Китай-город</div>
+<h3 class="el-h3">Москва, ул. Покровка, 1/13</h3><p>Перед визитом уточните, как найти вход.</p>
+<button class="el-btn" data-el="request" data-choice="Подскажите, как пройти к студии">Уточнить маршрут<svg class="el-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13" fill="none"/></svg></button></div></div>
+<h3 class="el-lead block">Частые вопросы</h3>
+<details open><summary>Сколько времени выделить на сеанс у Маши?</summary><p>Час на массаж и ещё 15 минут на душ.</p></details>
+<details><summary>Можно изменить силу нажатия?</summary><p>Да. Скажите Маше, если хочется помягче или интенсивнее.</p></details></section>
+<section id="usage">
+<div class="eyebrow">13 &nbsp; / &nbsp; ELYSIUM</div>
+<h2 class="el-h2">Как собрать новую страницу</h2><p class="intro el-body">Положите файлы рядом со страницей. Сохраните структуру assets/. Библиотека работает без сборки и внешних запросов. Подключите стили и сценарий один раз.</p><pre>&lt;link rel=&quot;stylesheet&quot; href=&quot;./elysium.css&quot;&gt;
+&lt;script defer src=&quot;./elysium.js&quot;&gt;&lt;/script&gt;
+&lt;body class=&quot;el&quot;&gt;
+  &lt;main class=&quot;el-wrap&quot;&gt;
+    &lt;section class=&quot;el-block&quot;&gt;
+      &lt;h1 class=&quot;el-h1&quot;&gt;Программы&lt;/h1&gt;
+    &lt;/section&gt;
+  &lt;/main&gt;
+&lt;/body&gt;</pre>
+<div class="spec"><strong>Движение</strong><p>160 мс обратная связь, 260 мс кнопки, 480 мс крупная смена сцены. При reduced-motion отключаем движение. Видео и звук запускает сам гость.</p></div>
+<div class="spec"><strong>Клавиатура</strong><p>Tab ведёт по видимым действиям, Enter активирует, Esc закрывает диалог. Для фокуса предусмотрен контур 3 px. При загрузке блокируйте повторную отправку.</p></div>
+<div class="spec"><strong>Перед запуском</strong><p>Замените тестовые адреса, подключите видео и подтверждённый канал администратора. Примеры бронирования только готовят текст. Полный порядок работы в README.md.</p></div></section></main>
+<script>function measure(){let r=document.getElementById('rulers'),n=getComputedStyle(r).gridTemplateColumns.split(' ').length;r.innerHTML=Array.from({length:n},(_,i)=>'<div class="ruler">'+(i+1)+'</div>').join('');document.getElementById('metrics').textContent=innerWidth+' px · контейнер '+r.clientWidth+' px · колонка '+r.firstChild.clientWidth+' px · промежуток '+getComputedStyle(r).columnGap}measure();addEventListener('resize',measure)</script>
+
+<dialog id="request" aria-labelledby="title-request">
+<div class="el-stack">
+<div class="el-split">
+<h2 class="el-lead" id="title-request">Обращение в ELYSIUM</h2>
+<button class="el-round " data-el="close" aria-label="Закрыть" ><svg class="el-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19" fill="none"/></svg></button></div><strong data-choice-label></strong>
+<label class="el-field">Текст для администратора
+<textarea rows="4"></textarea></label>
+<button class="el-btn el-primary" data-copy>Скопировать сообщение</button><p class="el-small" role="status"></p><p class="el-small">Демонстрация. Время визита подтверждает администратор. Отправка не подключена.</p></div></dialog>
+<dialog id="clip" aria-labelledby="title-clip">
+<div class="el-stack">
+<div class="el-split">
+<h2 class="el-lead" id="title-clip">Видеознакомство</h2>
+<button class="el-round " data-el="close" aria-label="Закрыть" ><svg class="el-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19" fill="none"/></svg></button></div><video hidden controls playsinline style="width:100%"></video><p>Видео пока недоступно. Фотографии и описание мастера можно посмотреть в профиле.</p></div></dialog>
+<dialog id="menu" aria-labelledby="title-menu">
+<div class="el-stack">
+<div class="el-split">
+<h2 class="el-lead" id="title-menu">Меню</h2>
+<button class="el-round " data-el="close" aria-label="Закрыть" ><svg class="el-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19" fill="none"/></svg></button></div>
+<nav class="el-menu"><a href="home.html#masters">Мастера</a><a href="maria.html#programs">Программы и цены</a><a href="index.html#space">Пространство</a><a href="index.html#academy">Обучение</a><a href="index.html#contacts">Контакты</a><a href="index.html#four">В четыре руки</a></nav></div></dialog>
+<dialog id="notice" aria-labelledby="title-notice">
+<div class="el-stack">
+<div class="el-split">
+<h2 class="el-lead" id="title-notice">ELYSIUM</h2>
+<button class="el-round " data-el="close" aria-label="Закрыть" ><svg class="el-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19" fill="none"/></svg></button></div><p></p></div></dialog>
+<dialog id="viewer" aria-labelledby="title-viewer">
+<div class="el-stack">
+<div class="el-split">
+<h2 class="el-lead" id="title-viewer">Галерея</h2>
+<button class="el-round " data-el="close" aria-label="Закрыть" ><svg class="el-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19" fill="none"/></svg></button></div>
+<figure role="img"></figure></div></dialog></body></html>

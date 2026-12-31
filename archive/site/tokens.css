@@ -1,0 +1,112 @@
+:root {
+  --el-color-ink: #201d21;
+  --el-color-text: #58515e;
+  --el-color-muted: #6a6270;
+  --el-color-accent: #784598;
+  --el-color-focus: #8241bd;
+  --el-color-line: #e8e4eb;
+  --el-color-edge: #918897;
+  --el-color-paper: #ffffff;
+  --el-color-mist: #f8f6fa;
+  --el-color-lilac: #f3ebfa;
+  --el-color-error: #ac2945;
+  --el-color-success: #20654d;
+  --el-color-warning: #834c13;
+  --el-space-0: 0px;
+  --el-space-4: 4px;
+  --el-space-8: 8px;
+  --el-space-12: 12px;
+  --el-space-16: 16px;
+  --el-space-20: 20px;
+  --el-space-24: 24px;
+  --el-space-28: 28px;
+  --el-space-32: 32px;
+  --el-space-36: 36px;
+  --el-space-40: 40px;
+  --el-space-48: 48px;
+  --el-space-56: 56px;
+  --el-space-64: 64px;
+  --el-space-72: 72px;
+  --el-space-80: 80px;
+  --el-space-96: 96px;
+  --el-space-112: 112px;
+  --el-space-128: 128px;
+  --el-radius-s: 12px;
+  --el-radius-m: 20px;
+  --el-radius-l: 24px;
+  --el-radius-pill: 999px;
+  --el-motion-fast: 160ms;
+  --el-motion-base: 260ms;
+  --el-motion-slow: 480ms;
+  --el-motion-ease: cubic-bezier(.22,.68,.26,1);
+  --el-shadow-primary: 0 5px 13px #35143818,4px 4px 28px #a16aff4a,-5px 2px 20px #de8cd52e;
+  --el-shadow-soft: 0 6px 26px #39213214,0 2px 5px #41243a0a,inset 0 0 0 1px #2612250d;
+  --el-size-s: 44px;
+  --el-size-m: 52px;
+  --el-size-l: 60px;
+  --el-size-container: 1268px;
+  --el-gradient-primary: linear-gradient(122deg,#201c22 36%,#34243d);
+  --el-type-display-desktop: 80px;
+  --el-type-display-mobile: 48px;
+  --el-type-display-line: 1.05;
+  --el-type-display-weight: 430;
+  --el-type-display-tracking: -0.057em;
+  --el-type-h1-desktop: 54px;
+  --el-type-h1-mobile: 36px;
+  --el-type-h1-line: 1.075;
+  --el-type-h1-weight: 450;
+  --el-type-h1-tracking: -0.037em;
+  --el-type-h2-desktop: 50px;
+  --el-type-h2-mobile: 32px;
+  --el-type-h2-line: 1.1;
+  --el-type-h2-weight: 440;
+  --el-type-h2-tracking: -0.048em;
+  --el-type-quote-desktop: 31px;
+  --el-type-quote-mobile: 23px;
+  --el-type-quote-line: 1.24;
+  --el-type-quote-weight: 430;
+  --el-type-quote-tracking: -0.036em;
+  --el-type-h3-desktop: 28px;
+  --el-type-h3-mobile: 23px;
+  --el-type-h3-line: 1.2;
+  --el-type-h3-weight: 490;
+  --el-type-h3-tracking: -0.035em;
+  --el-type-lead-desktop: 20px;
+  --el-type-lead-mobile: 18px;
+  --el-type-lead-line: 1.4;
+  --el-type-lead-weight: 500;
+  --el-type-lead-tracking: -0.024em;
+  --el-type-body-desktop: 18px;
+  --el-type-body-mobile: 16px;
+  --el-type-body-line: 1.5;
+  --el-type-body-weight: 400;
+  --el-type-body-tracking: -0.015em;
+  --el-type-label-desktop: 17px;
+  --el-type-label-mobile: 16px;
+  --el-type-label-line: 1.4;
+  --el-type-label-weight: 500;
+  --el-type-label-tracking: -0.02em;
+  --el-type-small-desktop: 16px;
+  --el-type-small-mobile: 16px;
+  --el-type-small-line: 1.45;
+  --el-type-small-weight: 400;
+  --el-type-small-tracking: -0.012em;
+}
+.el .el-display {font:var(--el-type-display-weight) var(--el-type-display-mobile)/var(--el-type-display-line) Onest,Arial,sans-serif;letter-spacing:var(--el-type-display-tracking)}
+@media(min-width:1000px){.el .el-display{font-size:var(--el-type-display-desktop)}}
+.el .el-h1 {font:var(--el-type-h1-weight) var(--el-type-h1-mobile)/var(--el-type-h1-line) Onest,Arial,sans-serif;letter-spacing:var(--el-type-h1-tracking)}
+@media(min-width:1000px){.el .el-h1{font-size:var(--el-type-h1-desktop)}}
+.el .el-h2 {font:var(--el-type-h2-weight) var(--el-type-h2-mobile)/var(--el-type-h2-line) Onest,Arial,sans-serif;letter-spacing:var(--el-type-h2-tracking)}
+@media(min-width:1000px){.el .el-h2{font-size:var(--el-type-h2-desktop)}}
+.el .el-quote {font:var(--el-type-quote-weight) var(--el-type-quote-mobile)/var(--el-type-quote-line) Onest,Arial,sans-serif;letter-spacing:var(--el-type-quote-tracking)}
+@media(min-width:1000px){.el .el-quote{font-size:var(--el-type-quote-desktop)}}
+.el .el-h3 {font:var(--el-type-h3-weight) var(--el-type-h3-mobile)/var(--el-type-h3-line) Onest,Arial,sans-serif;letter-spacing:var(--el-type-h3-tracking)}
+@media(min-width:1000px){.el .el-h3{font-size:var(--el-type-h3-desktop)}}
+.el .el-lead {font:var(--el-type-lead-weight) var(--el-type-lead-mobile)/var(--el-type-lead-line) Onest,Arial,sans-serif;letter-spacing:var(--el-type-lead-tracking)}
+@media(min-width:1000px){.el .el-lead{font-size:var(--el-type-lead-desktop)}}
+.el .el-body {font:var(--el-type-body-weight) var(--el-type-body-mobile)/var(--el-type-body-line) Onest,Arial,sans-serif;letter-spacing:var(--el-type-body-tracking)}
+@media(min-width:1000px){.el .el-body{font-size:var(--el-type-body-desktop)}}
+.el .el-label {font:var(--el-type-label-weight) var(--el-type-label-mobile)/var(--el-type-label-line) Onest,Arial,sans-serif;letter-spacing:var(--el-type-label-tracking)}
+@media(min-width:1000px){.el .el-label{font-size:var(--el-type-label-desktop)}}
+.el .el-small {font:var(--el-type-small-weight) var(--el-type-small-mobile)/var(--el-type-small-line) Onest,Arial,sans-serif;letter-spacing:var(--el-type-small-tracking)}
+@media(min-width:1000px){.el .el-small{font-size:var(--el-type-small-desktop)}}
