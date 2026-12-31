@@ -6,10 +6,11 @@ async function run() {
   const browser = await chromium.launch({ executablePath: process.env.CHROMIUM_PATH });
   fs.mkdirSync(out, { recursive: true });
   try {
-    for (const width of [320, 375, 390, 414, 768, 1024, 1280, 1440, 1920]) {
+    for (const width of [320, 375, 390, 414, 768, 1024, 1280, 1366, 1440, 1920, 2560]) {
       const capture = width === 390 || width === 1440;
+      const height = { 1366: 768, 1440: 900, 1920: 1080, 2560: 1080 }[width] || (width < 500 ? 844 : 1000);
       const page = await browser.newPage({
-        viewport: { width, height: width < 500 ? 844 : width === 1920 ? 1080 : 1000 },
+        viewport: { width, height },
         deviceScaleFactor: capture ? 2 : 1,
         hasTouch: width <= 768,
         isMobile: width < 500,
@@ -51,11 +52,22 @@ async function run() {
             .map((i) => i.src),
           title: document.querySelector('h1')?.innerText,
         }));
+        const margin = await page.locator('main').evaluate((el) => el.getBoundingClientRect().left);
+        if (width >= 1000 && Math.abs(margin - Math.min(64, Math.max(40, width / 30))) > 1) {
+          issues.push('Unexpected desktop margin ' + margin);
+        }
         if (name === 'index') {
+          const hero = await page.locator('.el-scene').boundingBox();
+          if (Math.abs(hero.x) > 1 || Math.abs(hero.width - width) > 1) issues.push('Hero width');
+          const actions = await page.locator('.el-hero .el-actions').boundingBox();
+          if (width >= 1000 && actions.y + actions.height > height) issues.push('Buttons below fold');
           const isStatic = await page.evaluate(() => {
             const img = document.querySelector('.el-scene img');
-            return img?.naturalWidth === 1920 && img.naturalHeight === 1080 &&
-              !document.querySelector('.el-hero video, .el-hero .motion');
+            return (
+              img?.naturalWidth === 1920 &&
+              img.naturalHeight === 1080 &&
+              !document.querySelector('.el-hero video, .el-hero .motion')
+            );
           });
           if (!isStatic) issues.push('Expected a static Full HD hero');
           if (width === 1920) await page.screenshot({ path: out + '/index-1920.png' });

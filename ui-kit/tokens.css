@@ -44,7 +44,9 @@
   --el-size-s: 44px;
   --el-size-m: 52px;
   --el-size-l: 60px;
-  --el-size-container: 1268px;
+  --el-size-portrait-limit: clamp(780px, 100svh - 192px, 1080px);
+  --el-size-container: 100%;
+  --el-size-page-inset: clamp(40px, 100vw / 30, 64px);
   --el-gradient-primary: linear-gradient(122deg,#201c22 36%,#34243d);
   --el-type-display-desktop: 80px;
   --el-type-display-mobile: 48px;

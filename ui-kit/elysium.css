@@ -1,7 +1,8 @@
 @import url("./tokens.css");
+@import url("./hero.css");
 @font-face{font-family:Onest;font-weight:100 900;src:url(assets/onest-latin-wght-normal.woff2);font-display:swap}
 @font-face{font-family:Onest;font-weight:100 900;src:url(assets/onest-cyrillic-wght-normal.woff2);unicode-range:U+400-52F,U+20BD;font-display:swap}
-.el{--ink:var(--el-color-ink);--violet:var(--el-color-accent);--rule:1px solid var(--el-color-line);--p:16px;--gap:12px;--cols:4;--section:56px;--card:var(--el-radius-m);--ease:var(--el-motion-base) var(--el-motion-ease);font:400 16px/1.5 Onest,Arial,sans-serif;color:var(--ink);letter-spacing:-.015em;background:var(--el-color-paper);margin:0}
+.el{--ink:var(--el-color-ink);--violet:var(--el-color-accent);--rule:1px solid var(--el-color-line);--p:16px;--gap:12px;--cols:4;--section:56px;--card:var(--el-radius-m);--ease:var(--el-motion-base) var(--el-motion-ease);font:400 16px/1.5 Onest,Arial,sans-serif;color:var(--ink);letter-spacing:-.015em;overflow-wrap:anywhere;background:var(--el-color-paper);margin:0}
 .el *,.el *:before,.el *:after,.el{box-sizing:border-box}
 .el :where(h1,h2,h3,h4,p,figure,fieldset){margin:0}
 .el :where(h1,h2,h3,h4){text-wrap:balance}
@@ -11,7 +12,7 @@
 .el button{background:none;border:0;padding:0}
 .el :is(a,button,summary,select,input[type=checkbox],input[type=radio]){cursor:pointer}
 .el :focus-visible,.el .is-focus{outline:3px solid var(--el-color-focus);outline-offset:4px}
-.el .el-wrap{width:min(calc(100% - var(--p) * 2),var(--el-size-container));margin-inline:auto}
+.el .el-wrap{width:calc(var(--el-size-container) - var(--p) * 2);margin-inline:auto}
 .el .el-grid{display:grid;grid-template-columns:repeat(var(--cols),minmax(0,1fr));gap:var(--gap)}
 .el .el-row,.el .el-split,.el .el-stack{display:flex;align-items:center;gap:var(--el-space-16);flex-wrap:wrap}
 .el .el-stack{flex-direction:column;align-items:stretch;flex-wrap:nowrap}
@@ -59,8 +60,7 @@
 .el .el-nav,.el .el-place{display:none}
 .el .el-head .el-round{height:44px;width:44px}
 .el .el-hero{position:relative;isolation:isolate}
-.el .el-scene{background:url(assets/duo.png) right top/100% auto no-repeat;aspect-ratio:1.2;background-size:145%;mask-image:linear-gradient(transparent,#000 7% 55%,transparent 97%)}
-.el .el-copy{margin:-10% 0 24px}.el .el-copy h1{margin:12px 0 16px}
+.el .el-copy{margin:0 0 24px}.el .el-copy h1{margin:12px 0 16px}
 .el .el-actions{display:flex;gap:12px;flex-wrap:wrap}.el .el-actions>*{flex:1 1 auto}
 .el .el-next{margin-top:18px}
 .el .el-title{margin-bottom:28px;align-items:end}
@@ -69,12 +69,12 @@
 .el .el-person,.el .el-service{min-width:0;position:relative;display:flex;flex-direction:column;gap:8px}
 .el .el-cover,.el .el-shot,.el .el-thumb{position:relative;background:var(--image) var(--pos,center)/var(--zoom,cover) no-repeat;border-radius:var(--card);overflow:hidden}
 .el .el-cover{aspect-ratio: .8;transition:box-shadow var(--ease)}
-.el .el-person:hover .el-cover,.el .el-service:hover .el-shot{box-shadow:var(--el-shadow-primary)}
+@media(hover:hover){.el .el-person:hover .el-cover,.el .el-service:hover .el-shot{box-shadow:var(--el-shadow-primary)}}
 .el .el-person h3{margin-top:8px}.el .el-name{display:flex;align-items:center;justify-content:space-between;width:100%;text-align:left}
 .el .el-name:after{content:"";position:absolute;inset:0}
-.el .el-name:hover .el-icon{transform:translate(2px,-2px)}
-.el .el-play{position:absolute;bottom:16px;left:16px;z-index:1;color:white;gap:12px;display:flex;align-items:center;text-shadow:0 1px 8px #201229}
-.el .el-play:hover .el-round{background:#4b2d60b0}
+@media(hover:hover){.el .el-name:hover .el-icon{transform:translate(2px,-2px)}}
+.el .el-play{position:absolute;bottom:16px;left:16px;border-radius:var(--el-radius-pill);z-index:1;color:white;gap:12px;display:flex;align-items:center;text-shadow:0 1px 8px #201229}
+@media(hover:hover){.el .el-play:hover .el-round{background:#4b2d60b0}}
 .el .el-tag{display:flex;align-items:center;gap:8px;color:var(--violet);font-weight:510;font-size:16px}
 .el .el-help{padding:32px 0;border-top:var(--rule);margin-top:48px;display:flex;flex-wrap:wrap;align-items:center;gap:20px}
 .el .el-help .mark{width:54px;height:54px;color:var(--violet);filter:drop-shadow(0 0 12px #ad76e45c)}
@@ -90,7 +90,7 @@
 .el .el-thumb[aria-pressed=true]{outline:2px solid var(--violet);outline-offset:3px}
 .el .el-thumb:focus-visible{box-shadow:inset 0 0 0 4px white}
 .el .el-profile h1{margin:4px 0 20px}
-.el .el-profile .el-quote{margin-bottom:16px}
+.el .el-profile .el-quote{max-width:22em;margin-bottom:16px}
 .el .el-profile p{max-width:560px}
 .el .el-facts{margin:24px 0 0}
 .el .el-facts div{display:grid;grid-template-columns:26px 1fr;gap:4px 10px;border-top:var(--rule);padding:12px 0}
@@ -106,8 +106,6 @@
 .el .el-services{grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
 .el .el-facts div{grid-template-columns:26px 32% 1fr}.el .el-facts dd{grid-column:3}
 .el .el-actions>*{flex:0 1 auto}
-.el .el-scene{aspect-ratio:1.9;background-size:95%}
-.el .el-copy{margin-top:-6%}
 .el .el-brand{font-size:23px;gap:9px}.el .mark{width:45px;height:45px}
 .el .el-total span{padding-left:20px;border-left:var(--rule)}
 }
@@ -120,15 +118,12 @@
 .el .el-services{grid-template-columns:repeat(3,minmax(0,1fr))}
 }
 @media(min-width:1000px){
-.el{--cols:12;--p:5.972vw;--gap:24px;--section:96px;font-size:18px}
+.el{--cols:12;--p:var(--el-size-page-inset);--gap:24px;--section:96px;font-size:18px}
 .el .el-head{height:90px}.el .el-nav,.el .el-place{display:flex;align-items:center;gap:clamp(16px,2vw,32px);font-size:16px}
 .el .el-place{gap:6px}.el .el-nav a:hover{color:var(--violet)}.el .el-mobile{display:none}
 .el .el-btn:not(.el-compact){font-size:17px;min-height:60px;padding:12px 28px;gap:13px}
-.el .el-hero{height:min(56.25vw,810px)}
-.el .el-scene{position:absolute;right:-6.5%;top:3%;width:102%;height:90%;z-index:-1;background-size:100%;mask-image:linear-gradient(transparent,#000 6% 52%,#000b 64%,transparent 94%)}
-.el .el-scene:after{position:absolute;inset:0;content:'';background:linear-gradient(90deg,white,transparent 36%),radial-gradient(ellipse 25% 40% at 100% 90%,white,transparent)}
 .el .el-copy{position:absolute;margin:0;bottom:23%;width:46%}
-.el .el-copy h1{font-size:min(3.75vw,54px);margin:18px 0 22px}
+.el .el-copy h1{margin:18px 0 22px}
 .el .el-copy p{max-width:460px;font-size:19px}
 .el .el-hero .el-actions,.el .el-next{position:absolute;bottom:8%;right:0}.el .el-next{left:0;right:auto;bottom:9%;gap:15px}
 .el .el-title{margin-bottom:38px}
@@ -151,22 +146,20 @@
 .el .el-menu{display:grid;gap:12px}
 .el .el-menu a{padding:12px 0;border-bottom:var(--rule)}
 .el .el-cover{width:100%}
-.el .el-hero .el-scene{right:-6%}
-@media(max-width:559px){.el .el-actions .el-btn{width:100%}.el .el-help .el-btn{width:100%;padding-inline:14px}.el .el-facts svg{grid-row:1/3}.el .el-scene{margin-inline:calc(-1 * var(--p))}}
+@media(max-width:559px){.el .el-actions .el-btn{width:100%}.el .el-help .el-btn{width:100%;padding-inline:14px}.el .el-facts svg{grid-row:1/3}}
 @media(min-width:1000px) and (max-width:1250px){.el .el-nav{gap:14px}.el .el-place{display:none}.el .el-profile .el-actions .el-btn{padding:10px 18px}.el .el-facts{font-size:16px}.el .el-hero .el-copy p{max-width:360px}}
 .el .el-person .el-play{z-index:2}
-.el .el-profile .el-mainpic{max-height:none}
+.el .el-profile .el-mainpic{max-height:var(--el-size-portrait-limit)}
 .el .el-facts dt span{color:var(--el-color-text)}
+.el .el-person .el-name:focus-visible{outline:none}
 .el .el-person .el-name:focus-visible:after{outline:2px solid var(--violet);outline-offset:4px;border-radius:var(--card)}
 .el .el-btn[aria-busy=true]{cursor:wait}
 .el .el-link:disabled{text-decoration:none}
-.el .el-thumb:hover{box-shadow:inset 0 0 0 3px #ffffffac}
+@media(hover:hover){.el .el-thumb:hover{box-shadow:inset 0 0 0 3px #ffffffac}}
 .el .el-field :is(input,select,textarea):focus-visible{border-color:var(--el-color-focus)}
 .el .el-cover.el-mainpic{width:100%}
 .el .el-cover.el-mainpic .el-play{font-weight:500}
 .el .el-cover .el-round svg{width:18px}
-@media(max-width:559px){.el .el-copy{margin-top:-4%}}
-@media(min-width:1000px){.el .el-scene{mask-image:linear-gradient(transparent,#000 6% 50%,#000b 61%,#0003 78%,transparent 91%)}}
 
 /* Axis alignment • Maria */
 @media(min-width:800px){

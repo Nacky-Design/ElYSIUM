@@ -1,5 +1,25 @@
 # ELYSIUM
 
+[Сайт](https://nacky-design.github.io/ElYSIUM/) · [Профиль Марии](https://nacky-design.github.io/ElYSIUM/maria.html) · [Скачать проект со всеми материалами в ZIP](https://github.com/Nacky-Design/ElYSIUM/archive/refs/heads/main.zip)
+
+## Антону · карта проекта
+
+| Что нужно | Где найти |
+| --- | --- |
+| Рабочие страницы | [Главная](site/index.html) · [Мария](site/maria.html) · [Стили](site/elysium.css) · [Поведение](site/elysium.js) |
+| Актуальные снимки | [Главная 390](docs/screenshots/index-390.png) · [1440](docs/screenshots/index-1440.png) · [1920](docs/screenshots/index-1920.png) · [Мария 390](docs/screenshots/maria-390.png) · [1440](docs/screenshots/maria-1440.png) |
+| UI kit | [Справочник](ui-kit/README.md) · [14 компонентов](ui-kit/snippets/) · [SVG](ui-kit/icons/) · [Сетка и типографика](ui-kit/tokens.css) · [JSON](ui-kit/tokens.json) |
+| Фотографии и шрифты | [Первый экран](site/assets/hero.png) · [Портреты](media/portraits/) · [Программы](media/programs/) · [Onest, лицензия и ресурсы сайта](site/assets/) |
+| Исходные макеты | [Все шесть PNG](refs/) · [Главная](refs/index-1440.png) · [Мария](refs/maria-1440.png) |
+| Исследование и UX | [M02](docs/ELYSIUM_DIS_M02_Checkpoint_v0.4.md) · [M03](docs/ELYSIUM_DIS_M03_UX_v0.1.md) |
+| История | [Исходный прототип](archive/site/) · [Задание](archive/ELYSIUM_CODEX_START.md) · [Версия из архива](archive/CODEX_START.md) · [Исходный ролик и описание](media/) · [Монтаж](archive/site/assets/hero.mp4) |
+
+Чтобы посмотреть интерактивный справочник, распакуйте ZIP и откройте `ui-kit/index.html` в браузере. В разделе «Сетка и ритм» размеры пересчитываются при изменении ширины окна. Для сравнения используйте [текущие снимки](docs/screenshots/). В исходных макетах боковые поля шире.
+
+В [архиве](archive/) сохранены старые материалы. Они описывают раннюю версию с видео и демонстрационными переходами. Для разработки используйте [site/](site/) и [ui-kit/](ui-kit/). [Снимок исходного комплекта](https://github.com/Nacky-Design/ElYSIUM/tree/421338fc76128b83718048ac5e3b33adb703d62d) сохраняет UI kit до обновления сетки.
+
+## Локальный запуск
+
 В корне проекта выполните команды с Python 3.8 или новее.
 
 ```sh
@@ -10,7 +30,11 @@ python3 -m http.server 4174 --bind 127.0.0.1 --directory dist
 Откройте http://127.0.0.1:4174/ или http://127.0.0.1:4174/maria.html.
 Для просмотра правок повторите сборку и обновите страницу.
 
-Исходные HTML, CSS, JavaScript, шрифт Onest и медиа лежат в `site/`. Сборка копирует их и `ui-kit/tokens.css` в автономную папку `dist/`. Образцы UI kit в неё не входят.
+Исходные HTML, CSS, JavaScript, шрифт Onest и медиа лежат в `site/`. Сборка копирует их и общие стили `ui-kit/tokens.css` и `ui-kit/hero.css` в автономную папку `dist/`. Образцы UI kit в неё не входят.
+
+## Ветки
+
+Если задача не указывает другую ветку, отправляйте изменения в `main`. GitHub Pages использует `gh-pages`, куда попадает только содержимое `dist/`. Материалы доступны в публичном репозитории.
 
 ## Главная
 
@@ -22,9 +46,10 @@ python3 -m http.server 4174 --bind 127.0.0.1 --directory dist
 
 ```sh
 CHROMIUM_PATH=/usr/bin/chromium node tests/layout.cjs
+CHROMIUM_PATH=/usr/bin/chromium node tests/focus.cjs
 ```
 
-Если используется Chromium из Playwright, опустите переменную CHROMIUM_PATH. Скрипт проверяет обе страницы на девяти ширинах, сообщает о переполнении, сдвигах макета, ошибках JS и HTTP, проверяет наличие фотографии Full HD и отсутствие запросов видео, сохраняет PNG 2× для 390 и 1440 и снимок первого экрана 1920 × 1080 в `screens/`. Браузерные тесты не требуются для запуска сайта.
+Если используется Chromium из Playwright, опустите переменную CHROMIUM_PATH. Первый скрипт проверяет обе страницы на 11 ширинах от 320 до 2560 px, сообщает о переполнении, сдвигах макета, ошибках JS и HTTP, проверяет наличие фотографии Full HD и отсутствие запросов видео, сохраняет PNG 2× для 390 и 1440 и снимок первого экрана 1920 × 1080 в `screens/`. Второй проверяет контуры карточек и возврат из профиля и диалогов с мышью, клавиатурой и эмуляцией касаний. Браузерные тесты не требуются для запуска сайта.
 
 Для ручной проверки откройте профиль по фото и имени, проверьте возврат по ссылке и через историю, пролистайте галерею свайпом и стрелками, закройте увеличение через Esc.
 

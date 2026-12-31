@@ -80,16 +80,16 @@
 <div class="el-small">60 минут массажа + 15 минут на душ</div></div></section>
 <section id="grid">
 <div class="eyebrow">04 &nbsp; / &nbsp; ELYSIUM</div>
-<h2 class="el-h2">Сетка и ритм</h2><p class="intro el-body">Контейнер .el-wrap ограничен 1268 px. При ширине 1440 px остаётся по 86 px с каждой стороны. Сетка ниже меняется вместе с окном.</p>
+<h2 class="el-h2">Сетка и ритм</h2><p class="intro el-body">Контейнер .el-wrap занимает всю ширину за вычетом боковых полей. При 1440 px поля составляют по 48 px, при 1920 px и шире — по 64 px. Сетка ниже меняется вместе с окном.</p>
 <div class="el-grid" id="rulers"></div>
 <div id="metrics" class="el-note"></div>
 <div class="spec"><strong>320–374</strong><p>4 колонки · поля 16 · промежутки 12 · секции 56</p></div>
 <div class="spec"><strong>375–559</strong><p>4 колонки · поля 20 · промежутки 12 · секции 56</p></div>
 <div class="spec"><strong>560–799</strong><p>8 колонок · поля 28 · промежутки 16 · секции 72</p></div>
 <div class="spec"><strong>800–999</strong><p>8 колонок · поля 40 · промежутки 20 · секции 72</p></div>
-<div class="spec"><strong>1000 и шире</strong><p>12 колонок · поля от 5,972 vw · промежутки 24 · секции 96</p></div>
+<div class="spec"><strong>1000 и шире</strong><p>12 колонок · поля 1/30 ширины окна, от 40 до 64 px · промежутки 24 · секции 96</p></div>
 <div class="spec"><strong>Каталог</strong><p>1 / 2 / 3 / 5 равных карточек при 320 / 560 / 800 / 1160 px. Между пятью карточками 20 px.</p></div>
-<div class="spec"><strong>Профиль</strong><p>На 1440 px портрет 528 px, отступ 96 px, описание 644 px. С 800 px две части, ниже одна.</p></div>
+<div class="spec"><strong>Профиль</strong><p>На 1440 px портрет занимает примерно 560 px, отступ 102 px, описание 682 px. С 800 px две части, ниже одна.</p></div>
 <h3 class="el-lead block">Шкала интервалов · px</h3>
 <div class="spacing"><span><i style="height:0px"></i>0</span><span><i style="height:4px"></i>4</span><span><i style="height:8px"></i>8</span><span><i style="height:12px"></i>12</span><span><i style="height:16px"></i>16</span><span><i style="height:20px"></i>20</span><span><i style="height:24px"></i>24</span><span><i style="height:28px"></i>28</span><span><i style="height:32px"></i>32</span><span><i style="height:36px"></i>36</span><span><i style="height:40px"></i>40</span><span><i style="height:48px"></i>48</span><span><i style="height:56px"></i>56</span><span><i style="height:64px"></i>64</span><span><i style="height:72px"></i>72</span><span><i style="height:80px"></i>80</span><span><i style="height:96px"></i>96</span><span><i style="height:112px"></i>112</span><span><i style="height:128px"></i>128</span></div>
 <h3 class="el-lead block">Правила близости</h3>
@@ -360,7 +360,7 @@
 &lt;article class=&quot;el-person&quot;&gt;&lt;div class=&quot;el-cover&quot; style=&quot;--image:url(&#x27;assets/pair.png&#x27;);--pos:97% 20%;--zoom:213% auto&quot;&gt;&lt;/div&gt;&lt;h3 class=&quot;el-h3&quot;&gt;&lt;button class=&quot;el-name&quot; data-el=&quot;notice&quot; data-note=&quot;Настя · Всё тело. Отдельный профиль ещё не подготовлен.&quot;&gt;Настя&lt;svg class=&quot;el-icon&quot; aria-hidden=&quot;true&quot; viewBox=&quot;0 0 24 24&quot;&gt;&lt;path d=&quot;M5 19 19 5M6 5h13v13&quot; fill=&quot;none&quot;/&gt;&lt;/svg&gt;&lt;/button&gt;&lt;/h3&gt;&lt;p class=&quot;el-small&quot;&gt;Мягкая проработка спины, шеи, рук и ног.&lt;/p&gt;&lt;/article&gt;
 &lt;/div&gt;&lt;/section&gt;</textarea></details>
 <details class="snippet"><summary>Разметка · хиро</summary>
-<textarea aria-label="Код компонента" readonly onclick="this.select()">&lt;section class=&quot;el-hero&quot;&gt;&lt;div class=&quot;el-scene&quot;&gt;&lt;/div&gt;&lt;div class=&quot;el-copy&quot;&gt;&lt;div class=&quot;el-lead&quot;&gt;Студия массажа в центре Москвы&lt;/div&gt;&lt;h1 class=&quot;el-h1&quot;&gt;Эстетика в&amp;nbsp;каждом&lt;br&gt;прикосновении&lt;/h1&gt;&lt;p class=&quot;el-body&quot;&gt;60 или 90 минут для себя. Темп и&amp;nbsp;силу нажатия вы&amp;nbsp;выбираете вместе с&amp;nbsp;мастером.&lt;/p&gt;&lt;/div&gt;
+<textarea aria-label="Код компонента" readonly onclick="this.select()">&lt;section class=&quot;el-hero&quot;&gt;&lt;div class=&quot;el-scene&quot; aria-hidden=&quot;true&quot;&gt;&lt;img src=&quot;assets/hero.png&quot; width=&quot;1920&quot; height=&quot;1080&quot; alt=&quot;&quot; fetchpriority=&quot;high&quot;&gt;&lt;/div&gt;&lt;div class=&quot;el-copy&quot;&gt;&lt;div class=&quot;el-lead&quot;&gt;Студия массажа в центре Москвы&lt;/div&gt;&lt;h1 class=&quot;el-h1&quot;&gt;Эстетика в&amp;nbsp;каждом&lt;br&gt;прикосновении&lt;/h1&gt;&lt;p class=&quot;el-body&quot;&gt;60 или 90 минут для себя. Темп и&amp;nbsp;силу нажатия вы&amp;nbsp;выбираете вместе с&amp;nbsp;мастером.&lt;/p&gt;&lt;/div&gt;
 &lt;div class=&quot;el-actions&quot;&gt;&lt;button class=&quot;el-btn el-primary&quot; data-el=&quot;request&quot; &gt;Записаться&lt;svg class=&quot;el-icon&quot; aria-hidden=&quot;true&quot; viewBox=&quot;0 0 24 24&quot;&gt;&lt;path d=&quot;M5 19 19 5M6 5h13v13&quot; fill=&quot;none&quot;/&gt;&lt;/svg&gt;&lt;/button&gt;&lt;a class=&quot;el-btn&quot; href=&quot;maria.html#programs&quot; &gt;Программы и цены&lt;/a&gt;&lt;/div&gt;&lt;a class=&quot;el-link el-quiet el-next&quot; href=&quot;#masters&quot;&gt;&lt;span class=&quot;el-round&quot;&gt;&lt;svg class=&quot;el-icon&quot; aria-hidden=&quot;true&quot; viewBox=&quot;0 0 24 24&quot;&gt;&lt;path d=&quot;M12 3v18m-7-7 7 7 7-7&quot; fill=&quot;none&quot;/&gt;&lt;/svg&gt;&lt;/span&gt;Выбрать мастера&lt;/a&gt;&lt;/section&gt;</textarea></details></section>
 <section id="patterns">
 <div class="eyebrow">12 &nbsp; / &nbsp; ELYSIUM</div>
@@ -397,9 +397,9 @@
   &lt;/main&gt;
 &lt;/body&gt;</pre>
 <div class="spec"><strong>Движение</strong><p>160 мс обратная связь, 260 мс кнопки, 480 мс крупная смена сцены. При reduced-motion отключаем движение. Видео и звук запускает сам гость.</p></div>
-<div class="spec"><strong>Клавиатура</strong><p>Tab ведёт по видимым действиям, Enter активирует, Esc закрывает диалог. Для фокуса предусмотрен контур 3 px. При загрузке блокируйте повторную отправку.</p></div>
+<div class="spec"><strong>Клавиатура</strong><p>Tab ведёт по видимым действиям, Enter активирует, Esc закрывает диалог. На карточке один контур 2 px, у остальных действий 3 px. При загрузке блокируйте повторную отправку.</p></div>
 <div class="spec"><strong>Перед запуском</strong><p>Замените тестовые адреса, подключите видео и подтверждённый канал администратора. Примеры бронирования только готовят текст. Полный порядок работы в README.md.</p></div></section></main>
-<script>function measure(){let r=document.getElementById('rulers'),n=getComputedStyle(r).gridTemplateColumns.split(' ').length;r.innerHTML=Array.from({length:n},(_,i)=>'<div class="ruler">'+(i+1)+'</div>').join('');document.getElementById('metrics').textContent=innerWidth+' px · контейнер '+r.clientWidth+' px · колонка '+r.firstChild.clientWidth+' px · промежуток '+getComputedStyle(r).columnGap}measure();addEventListener('resize',measure)</script>
+<script>function measure(){let r=document.getElementById('rulers'),n=getComputedStyle(r).gridTemplateColumns.split(' ').length;r.innerHTML=Array.from({length:n},(_,i)=>'<div class="ruler">'+(i+1)+'</div>').join('');document.getElementById('metrics').textContent=innerWidth+' px · поле '+Math.round(r.getBoundingClientRect().left)+' px · контейнер '+r.clientWidth+' px · колонка '+r.firstChild.clientWidth+' px · промежуток '+getComputedStyle(r).columnGap}measure();addEventListener('resize',measure)</script>
 
 <dialog id="request" aria-labelledby="title-request">
 <div class="el-stack">
