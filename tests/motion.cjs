@@ -19,7 +19,7 @@ async function check(browser, mobile) {
       const el = event.target;
       if (
         el.matches(
-          '.el-scene, .el-scene *, .el-copy h1 span, .el-person, .el-menu > *, .el-service, .el-profile h1',
+          '.el-scene, .el-scene *, .el-copy h1 span, .el-person, .el-menu > *, .el-soon, .el-location, .el-service, .el-profile h1',
         )
       ) {
         window.motionEvents.push([
@@ -53,7 +53,7 @@ async function check(browser, mobile) {
     await settle();
     assert.deepEqual(
       (await events()).slice(2).map((e) => e[1]),
-      ['0s', '0.05s', '0.1s', '0.15s', '0.2s'],
+      ['0s', '0.06s', '0.12s', '0.18s'],
     );
     await page.tap('.el-menu a[href="#masters"]');
   } else {

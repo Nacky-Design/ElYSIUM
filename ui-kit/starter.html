@@ -7,9 +7,9 @@
   </head><body class="el">
 
 <header class="el-head el-wrap"><a class="el-brand" href="home.html"><svg class="mark" viewBox="0 0 48 48" style="stroke:none;fill:currentColor"><path d="M43 6C20 1 3 10 7 20C10 27 23 27 34 21C22 23 13 21 13 17C13 11 27 7 43 6Z"/><path d="M40 12C25 12 17 17 12 22C-6 39 19 53 44 31C20 43 3 35 15 24C22 18 30 16 40 12Z"/><path d="M41 22C31 31 21 35 14 31C19 30 30 28 41 22Z"/></svg> ELYSIUM</a>
-<nav class="el-nav"><a href="home.html#masters">Мастера</a><a href="maria.html#programs">Программы и цены</a><a href="index.html#space">Пространство</a><a href="index.html#academy">Обучение</a><a href="index.html#contacts">Контакты</a></nav><a class="el-place" href="index.html#contacts"><svg class="el-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 22S4 14 4 9a8 8 0 1 1 16 0c0 5-8 13-8 13ZM15 9a3 3 0 1 1-6 0 3 3 0 1 1 6 0" fill="none"/></svg>Китай-город</a>
+<nav class="el-nav" aria-label="Основная навигация"><a href="home.html#masters">Мастера</a><a href="maria.html#programs">Программы и цены</a><a href="index.html#space">Пространство</a><a href="index.html#academy">Обучение</a><a href="index.html#contacts">Контакты</a></nav><a class="el-place" href="index.html#contacts"><svg class="el-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 22S4 14 4 9a8 8 0 1 1 16 0c0 5-8 13-8 13ZM15 9a3 3 0 1 1-6 0 3 3 0 1 1 6 0" fill="none"/></svg>Китай-город</a>
 <button class="el-mobile el-btn el-compact el-primary" data-el="request" >Записаться</button>
-<button class="el-round el-mobile" data-el="menu" aria-label="Меню" ><svg class="el-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 8h18M3 16h18" fill="none"/></svg></button></header>
+<button class="el-round el-mobile" data-el="menu" aria-label="Меню" aria-haspopup="dialog" aria-controls="menu" ><svg class="el-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 8h18M3 16h18" fill="none"/></svg></button></header>
 <main class="el-wrap">
 <section class="el-block">
 <h1 class="el-h1">Программы массажа</h1></section>
@@ -50,12 +50,42 @@
 <div class="el-split">
 <h2 class="el-lead" id="title-clip">Видеознакомство</h2>
 <button class="el-round " data-el="close" aria-label="Закрыть" ><svg class="el-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19" fill="none"/></svg></button></div><video hidden controls playsinline style="width:100%"></video><p>Видео пока недоступно. Фотографии и описание мастера можно посмотреть в профиле.</p></div></dialog>
-<dialog id="menu" aria-labelledby="title-menu">
-<div class="el-stack">
-<div class="el-split">
-<h2 class="el-lead" id="title-menu">Меню</h2>
-<button class="el-round " data-el="close" aria-label="Закрыть" ><svg class="el-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19" fill="none"/></svg></button></div>
-<nav class="el-menu"><a href="home.html#masters">Мастера</a><a href="maria.html#programs">Программы и цены</a><a href="index.html#space">Пространство</a><a href="index.html#academy">Обучение</a><a href="index.html#contacts">Контакты</a><a href="index.html#four">В четыре руки</a></nav></div></dialog>
+<dialog id="menu" aria-label="Меню" closedby="any">
+  <div class="el-split">
+    <a class="el-brand" href="home.html"><img class="mark" alt="" src="assets/mark.svg" />ELYSIUM</a>
+    <button class="el-round" data-el="close" aria-label="Закрыть меню" autofocus>
+      <svg class="el-icon" aria-hidden="true" viewBox="0 0 24 24">
+        <path d="M5 5l14 14M19 5 5 19" />
+      </svg>
+    </button>
+  </div>
+  <nav class="el-menu" aria-label="Основная навигация">
+    <a href="home.html#masters">Мастера
+      <svg class="el-icon" aria-hidden="true" viewBox="0 0 24 24">
+        <path d="M5 19 19 5M6 5h13v13" />
+      </svg>
+    </a>
+    <a href="maria.html#programs">Программы и цены
+      <svg class="el-icon" aria-hidden="true" viewBox="0 0 24 24">
+        <path d="M5 19 19 5M6 5h13v13" />
+      </svg>
+    </a>
+  </nav>
+  <div class="el-soon">
+    <h2>Скоро</h2>
+    <ul>
+      <li>Пространство</li>
+      <li>Обучение</li>
+      <li>Контакты</li>
+    </ul>
+  </div>
+  <div class="el-location">
+    <svg class="el-icon" aria-hidden="true" viewBox="0 0 24 24">
+      <path d="M12 22S4 14 4 9a8 8 0 1 1 16 0c0 5-8 13-8 13ZM15 9a3 3 0 1 1-6 0 3 3 0 1 1 6 0" />
+    </svg>
+    Китай-город
+  </div>
+</dialog>
 <dialog id="notice" aria-labelledby="title-notice">
 <div class="el-stack">
 <div class="el-split">

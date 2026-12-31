@@ -25,6 +25,22 @@
   document.addEventListener('focusin', revealControl);
   document.addEventListener('pointerdown', revealControl);
 
+  const menu = document.querySelector('dialog#menu');
+  if (menu) {
+    const desktop = matchMedia('(min-width: 1000px)');
+    desktop.addEventListener('change', () => {
+      if (!desktop.matches || !menu.open) return;
+      menu.close();
+      document.querySelector('.el-nav a')?.focus({ preventScroll: true });
+    });
+    // Older browsers lack the native closedby="any" light dismiss.
+    if (!('closedBy' in menu)) {
+      menu.addEventListener('click', (event) => {
+        if (event.target === menu && event.clientY >= menu.getBoundingClientRect().bottom) menu.close();
+      });
+    }
+  }
+
   if (returning || reduce.matches) {
     root.classList.add('el-restored');
     return;

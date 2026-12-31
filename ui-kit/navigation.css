@@ -1,0 +1,262 @@
+/* Shared header for the site and UI kit. The sheet repeats the same top row. */
+.el .el-head,
+.el #menu .el-split {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  height: 72px;
+}
+.el .el-head .el-round,
+.el #menu .el-round {
+  width: var(--el-size-s);
+  height: var(--el-size-s);
+}
+.el .el-nav,
+.el .el-place {
+  display: none;
+}
+
+@media (min-width: 1000px) {
+  .el .el-head {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    justify-items: start;
+    height: 90px;
+  }
+  .el .el-head .el-mobile {
+    display: none;
+  }
+  .el .el-place {
+    display: flex;
+    align-items: center;
+    justify-self: end;
+    min-height: var(--el-size-s);
+    gap: 6px;
+    font-size: var(--el-type-small-desktop);
+    color: var(--el-color-text);
+  }
+  .el .el-nav {
+    --side: clamp(7px, 3vw - 22px, 26px);
+    display: flex;
+    font-size: clamp(16px, 1.25vw, var(--el-type-body-desktop));
+    letter-spacing: -0.023em;
+  }
+  /* Adjacent hit areas meet halfway between labels. */
+  .el .el-nav > * {
+    position: relative;
+    display: flex;
+    align-items: center;
+    padding: 10px var(--side);
+    min-height: var(--el-size-s);
+    border-radius: var(--el-radius-pill);
+  }
+  .el .el-nav > button {
+    color: var(--el-color-text);
+  }
+  .el .el-nav > :focus-visible {
+    outline: 2px solid var(--el-color-focus);
+    outline-offset: -2px;
+    color: var(--violet);
+  }
+  /* The curve always occupies its full width, including on interrupted hovers. */
+  .el .el-nav > *::after {
+    content: '';
+    position: absolute;
+    inset: auto calc(var(--side) + 2%) 2px;
+    height: 6px;
+    pointer-events: none;
+    background: linear-gradient(90deg, #caa1de, var(--violet) 52%, #c693dc);
+    mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 6' preserveAspectRatio='none'%3E%3Cpath d='M0 3 Q39 -2 100 4 Q46 2 0 3Z'/%3E%3C/svg%3E")
+      center / 100% 100% no-repeat;
+    opacity: 0;
+  }
+  .el .el-nav > :focus-visible::after {
+    opacity: 1;
+  }
+  @media (hover: hover) {
+    .el .el-nav:not(:has(:focus-visible)) > :hover,
+    .el .el-place:hover {
+      color: var(--violet);
+    }
+    .el .el-nav:not(:has(:focus-visible)) > :hover::after {
+      opacity: 1;
+    }
+  }
+}
+
+.el #menu {
+  position: fixed;
+  inset: 0 0 auto;
+  width: 100%;
+  max-width: none;
+  max-height: 100dvh;
+  overflow: auto;
+  overscroll-behavior: contain;
+  margin: 0;
+  padding: 0 var(--p) max(26px, env(safe-area-inset-bottom));
+  border-radius: 0 0 28px 28px;
+  background: linear-gradient(165deg, white 57%, #faf4fe);
+}
+.el #menu::backdrop {
+  background: #21102d24;
+  backdrop-filter: blur(5px);
+}
+html:has(#menu[open]) {
+  overflow: hidden;
+}
+.el #menu .el-split {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  background: white;
+}
+.el .el-menu {
+  margin-top: 16px;
+}
+.el .el-menu a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  border-bottom: var(--rule);
+  padding: 12px 0;
+  font-size: clamp(24px, 7.7vw, 34px);
+  letter-spacing: -0.05em;
+}
+.el .el-menu .el-icon {
+  color: var(--violet);
+  width: 24px;
+  height: 24px;
+}
+.el .el-soon {
+  margin-top: 28px;
+  color: var(--el-color-muted);
+}
+.el .el-soon h2 {
+  font-size: 14px;
+  font-weight: 400;
+  letter-spacing: 0.02em;
+  color: var(--violet);
+}
+.el .el-soon ul {
+  margin: 5px 0 28px;
+  padding: 0;
+  list-style: none;
+  font-size: 20px;
+  line-height: 2;
+  letter-spacing: -0.025em;
+}
+.el .el-location {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: var(--el-color-muted);
+}
+.el .el-menu a:is(:focus-visible, :active) {
+  color: var(--violet);
+}
+
+@media screen and (prefers-reduced-motion: no-preference) {
+  .el .el-nav > *,
+  .el .el-place,
+  .el .el-menu a {
+    transition: color var(--ease);
+  }
+  @media (min-width: 1000px) {
+    html:not(.el-restored) .el .el-nav > * {
+      --rise: 4px;
+      animation: el-arrive var(--el-motion-slow) var(--el-motion-flow) var(--delay, 0ms) backwards;
+    }
+    .el .el-nav > :nth-child(2) {
+      --delay: 35ms;
+    }
+    .el .el-nav > :nth-child(3) {
+      --delay: 70ms;
+    }
+    .el .el-nav > :nth-child(4) {
+      --delay: 105ms;
+    }
+    .el .el-nav > :nth-child(5) {
+      --delay: 140ms;
+    }
+    @media (hover: hover) {
+      .el .el-place:hover .el-icon {
+        transform: translateY(-2px);
+      }
+      .el .el-nav > *::after {
+        transition: opacity var(--el-motion-fast) ease-out;
+      }
+      /* Ignore brief crossings. Fade the entire line into focus at once. */
+      .el .el-nav:not(:has(:focus-visible)) > :hover::after {
+        transition: opacity 320ms cubic-bezier(0.28, 0.1, 0.25, 1) 40ms;
+      }
+    }
+  }
+
+  /* The logo and close button stay in place while the lower edge opens. */
+  .el #menu[open] .el-menu a,
+  .el #menu[open] .el-soon,
+  .el #menu[open] .el-location {
+    --rise: 9px;
+    animation: el-arrive var(--el-motion-slow) var(--el-motion-flow) var(--delay, 0ms) backwards;
+  }
+  .el #menu .el-menu a + a {
+    --delay: 60ms;
+  }
+  .el #menu .el-soon {
+    --delay: 120ms;
+  }
+  .el #menu .el-location {
+    --delay: 180ms;
+  }
+
+  @supports not (overlay: auto) {
+    .el #menu[open] {
+      animation: el-open-menu 420ms var(--el-motion-flow);
+    }
+    .el #menu[open]::backdrop {
+      animation: el-veil var(--el-motion-base) ease-out;
+    }
+    @keyframes el-open-menu {
+      from {
+        clip-path: inset(0 0 calc(100% - 72px) round 0 0 28px 28px);
+      }
+      to {
+        clip-path: inset(0 round 0 0 28px 28px);
+      }
+    }
+  }
+  @supports (transition-behavior: allow-discrete) and (overlay: auto) {
+    .el #menu,
+    .el #menu::backdrop {
+      opacity: 0;
+      transition:
+        opacity 200ms ease,
+        clip-path 240ms ease,
+        display 240ms allow-discrete,
+        overlay 240ms allow-discrete;
+    }
+    .el #menu {
+      clip-path: inset(0 0 calc(100% - 72px) round 0 0 28px 28px);
+    }
+    .el #menu[open],
+    .el #menu[open]::backdrop {
+      opacity: 1;
+      transition-duration: 240ms, 420ms, 420ms, 420ms;
+      transition-timing-function: var(--el-motion-flow);
+    }
+    .el #menu[open] {
+      clip-path: inset(0 round 0 0 28px 28px);
+    }
+    @starting-style {
+      .el #menu[open],
+      .el #menu[open]::backdrop {
+        opacity: 0;
+      }
+      .el #menu[open] {
+        clip-path: inset(0 0 calc(100% - 72px) round 0 0 28px 28px);
+      }
+    }
+  }
+}

@@ -8,6 +8,7 @@
 | --- | --- |
 | Рабочие страницы | [Главная](site/index.html) · [Мария](site/maria.html) · [Стили](site/elysium.css) · [Поведение](site/elysium.js) |
 | Актуальные снимки | [Главная 390](docs/screenshots/index-390.png) · [1440](docs/screenshots/index-1440.png) · [1920](docs/screenshots/index-1920.png) · [Мария 390](docs/screenshots/maria-390.png) · [1440](docs/screenshots/maria-1440.png) |
+| Меню | [Наведение на компьютере, MP4](docs/screenshots/menu-hover.mp4) · [Панель на телефоне](docs/screenshots/menu-390.png) · [Общие стили](ui-kit/navigation.css) |
 | UI kit | [Справочник](ui-kit/README.md) · [14 компонентов](ui-kit/snippets/) · [SVG](ui-kit/icons/) · [Сетка и типографика](ui-kit/tokens.css) · [JSON](ui-kit/tokens.json) |
 | Фотографии и шрифты | [Первый экран](site/assets/hero.png) · [Портреты](media/portraits/) · [Программы](media/programs/) · [Onest, лицензия и ресурсы сайта](site/assets/) |
 | Исходные макеты | [Все шесть PNG](refs/) · [Главная](refs/index-1440.png) · [Мария](refs/maria-1440.png) |
@@ -30,7 +31,7 @@ python3 -m http.server 4174 --bind 127.0.0.1 --directory dist
 Откройте http://127.0.0.1:4174/ или http://127.0.0.1:4174/maria.html.
 Для просмотра правок повторите сборку и обновите страницу.
 
-Исходные HTML, CSS, JavaScript, шрифт Onest и медиа лежат в `site/`. Сборка копирует их и общие файлы `tokens.css`, `hero.css`, `motion.css` и `motion.js` из [UI kit](ui-kit/README.md) в автономную папку `dist/`. Образцы UI kit в неё не входят.
+Исходные HTML, CSS, JavaScript, шрифт Onest и медиа лежат в `site/`. Сборка копирует их и общие файлы `tokens.css`, `hero.css`, `navigation.css`, `motion.css` и `motion.js` из [UI kit](ui-kit/README.md) в автономную папку `dist/`. Образцы UI kit в неё не входят.
 
 ## Ветки
 
@@ -48,9 +49,10 @@ python3 -m http.server 4174 --bind 127.0.0.1 --directory dist
 CHROMIUM_PATH=/usr/bin/chromium node tests/layout.cjs
 CHROMIUM_PATH=/usr/bin/chromium node tests/focus.cjs
 CHROMIUM_PATH=/usr/bin/chromium node tests/motion.cjs
+CHROMIUM_PATH=/usr/bin/chromium node tests/navigation.cjs
 ```
 
-Если используется Chromium из Playwright, опустите переменную CHROMIUM_PATH. Первый скрипт проверяет обе страницы на 11 ширинах от 320 до 2560 px, сообщает о переполнении, сдвигах макета, ошибках JS и HTTP, проверяет наличие фотографии Full HD и отсутствие запросов видео, сохраняет PNG 2× для 390 и 1440 и снимок первого экрана 1920 × 1080 в `screens/`. Второй проверяет контуры карточек и возврат из профиля и диалогов с мышью, клавиатурой и эмуляцией касаний. Третий проверяет анимацию на компьютере и телефоне, возврат к карточке и режим сокращённого движения. Браузерные тесты не требуются для запуска сайта.
+Если используется Chromium из Playwright, опустите переменную CHROMIUM_PATH. Первый скрипт проверяет обе страницы на 11 ширинах от 320 до 2560 px, сообщает о переполнении, сдвигах макета, ошибках JS и HTTP, проверяет наличие фотографии Full HD и отсутствие запросов видео, сохраняет PNG 2× для 390 и 1440 и снимок первого экрана 1920 × 1080 в `screens/`. Второй проверяет контуры карточек и возврат из профиля и диалогов с мышью, клавиатурой и эмуляцией касаний. Третий проверяет анимацию на компьютере и телефоне, возврат к карточке и режим сокращённого движения. Четвёртый проверяет геометрию штриха при наведении, центровку навигации, фокус, закрытие меню и переходы между страницами. Браузерные тесты не требуются для запуска сайта.
 
 Для ручной проверки откройте профиль по фото и имени, проверьте возврат по ссылке и через историю, пролистайте галерею свайпом и стрелками, закройте увеличение через Esc.
 
