@@ -42,7 +42,11 @@ async function run() {
             ...Array.from(document.images, (i) => i.decode().catch(() => {})),
           ]);
         });
-        await page.waitForTimeout(250);
+        // Capture the final design only after the introductory sequence settles.
+        await page.evaluate(async () => {
+          await new Promise((resolve) => requestAnimationFrame(() => requestAnimationFrame(resolve)));
+          await Promise.allSettled(document.getAnimations().map((animation) => animation.finished));
+        });
         const result = await page.evaluate(() => ({
           viewport: innerWidth,
           overflow: document.documentElement.scrollWidth - innerWidth,

@@ -1,0 +1,152 @@
+/* Thin tapered stroke, echoing the three curves in the ELYSIUM mark. */
+.el .el-nav > * {
+  position: relative;
+  padding-block: 10px;
+}
+.el .el-nav > *::after {
+  content: '';
+  position: absolute;
+  inset: auto 3% 2px;
+  height: 6px;
+  pointer-events: none;
+  background: linear-gradient(90deg, #caa1de, var(--violet) 52%, #c693dc);
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 6' preserveAspectRatio='none'%3E%3Cpath d='M0 3 Q39 -2 100 4 Q46 2 0 3Z'/%3E%3C/svg%3E")
+    center / 100% 100% no-repeat;
+  opacity: 0;
+  transform: scaleX(0);
+  transform-origin: left;
+}
+.el .el-nav > :focus-visible::after {
+  opacity: 1;
+  transform: scaleX(1);
+}
+@media (hover: hover) {
+  .el .el-nav > :hover::after {
+    opacity: 1;
+    transform: scaleX(1);
+  }
+  .el .el-menu > :hover {
+    color: var(--violet);
+  }
+}
+.el .el-copy h1 > span {
+  display: block;
+}
+
+@keyframes el-arrive {
+  from {
+    opacity: 0;
+    translate: 0 var(--rise, 14px);
+  }
+  to {
+    opacity: 1;
+    translate: 0 0;
+  }
+}
+@keyframes el-unfold {
+  from {
+    opacity: 0;
+    filter: blur(3px);
+    translate: 0 0.46em;
+  }
+  to {
+    opacity: 1;
+    filter: blur(0);
+    translate: 0 0;
+  }
+}
+@media screen and (prefers-reduced-motion: no-preference) {
+  html.el-smooth {
+    scroll-behavior: smooth;
+  }
+  .el .el-nav > *,
+  .el .el-place,
+  .el .el-menu > * {
+    transition: color var(--ease);
+  }
+  .el .el-nav > *::after {
+    transition:
+      transform var(--el-motion-slow) var(--el-motion-flow),
+      opacity var(--ease);
+  }
+
+  @media (hover: hover) {
+    .el .el-next:hover .el-icon {
+      transform: translateY(3px);
+    }
+    .el .el-place:hover .el-icon {
+      transform: translateY(-2px);
+    }
+  }
+
+  /* Keep the photograph stationary and leave all line boxes in the layout. */
+  .el .el-copy .el-lead,
+  .el .el-copy p,
+  .el .el-hero .el-actions,
+  .el .el-next,
+  .el .el-arriving {
+    animation: el-arrive var(--el-motion-reveal) var(--el-motion-flow) var(--delay, 0ms) backwards;
+  }
+  .el .el-copy .el-lead {
+    --rise: 8px;
+  }
+  .el .el-copy h1 > span {
+    animation: el-unfold 940ms var(--el-motion-flow) 90ms backwards;
+  }
+  .el .el-copy h1 > span + span {
+    animation-delay: 230ms;
+  }
+  .el .el-copy p {
+    --delay: 360ms;
+  }
+  .el .el-hero .el-actions {
+    --delay: 480ms;
+  }
+  .el .el-next {
+    --delay: 550ms;
+    --rise: 8px;
+  }
+  .el .el-person,
+  .el .el-service {
+    --rise: 22px;
+  }
+
+  /* Native dialogs still handle Esc, focus containment and restoration. */
+  .el dialog[open] {
+    --rise: 9px;
+    animation: el-arrive 360ms var(--el-motion-flow);
+  }
+  .el dialog[open]::backdrop {
+    animation: el-veil var(--el-motion-base) ease-out;
+  }
+  .el #menu[open] .el-menu > * {
+    animation: el-arrive var(--el-motion-slow) var(--el-motion-flow) backwards;
+  }
+  .el #menu .el-menu > :nth-child(2) {
+    animation-delay: 50ms;
+  }
+  .el #menu .el-menu > :nth-child(3) {
+    animation-delay: 100ms;
+  }
+  .el #menu .el-menu > :nth-child(4) {
+    animation-delay: 150ms;
+  }
+  .el #menu .el-menu > :nth-child(5) {
+    animation-delay: 200ms;
+  }
+  .el #menu .el-menu > :nth-child(6) {
+    animation-delay: 250ms;
+  }
+  .el-restored .el-hero * {
+    animation: none !important;
+  }
+
+  @keyframes el-veil {
+    from {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+}
