@@ -13,10 +13,10 @@
       crossorigin
     />
     <link rel="preload" href="assets/onest-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
-    <link rel="stylesheet" href="elysium.css?v=3" />
+    <link rel="stylesheet" href="elysium.css?v=4" />
     <script defer src="elysium.js?v=3"></script>
-    <link rel="stylesheet" href="./motion.css" />
-    <script defer src="./motion.js"></script>
+    <link rel="stylesheet" href="./motion.css?v=4" />
+    <script defer src="./motion.js?v=4"></script>
   </head>
   <body class="el">
     <header class="el-head el-wrap">
@@ -28,7 +28,7 @@
         </svg>
         ELYSIUM
       </a>
-      <nav class="el-nav">
+      <nav class="el-nav" aria-label="Основная навигация">
         <a href="index.html#masters">Мастера</a>
         <a href="#programs">Программы и цены</a>
         <button data-el="notice" data-note="Раздел «Пространство» готовится.">Пространство</button>
@@ -51,7 +51,13 @@
       >
         Записаться
       </button>
-      <button class="el-round el-mobile" data-el="menu" aria-label="Меню">
+      <button
+        class="el-round el-mobile"
+        data-el="menu"
+        aria-label="Меню"
+        aria-haspopup="dialog"
+        aria-controls="menu"
+      >
         <svg class="el-icon" aria-hidden="true" viewBox="0 0 24 24">
           <path d="M3 8h18M3 16h18" fill="none" />
         </svg>
@@ -405,23 +411,42 @@
         <p>Видеознакомство пока недоступно.</p>
       </div>
     </dialog>
-    <dialog id="menu" aria-labelledby="title-menu">
-      <div class="el-stack">
-        <div class="el-split">
-          <h2 class="el-lead" id="title-menu">Меню</h2>
-          <button class="el-round" data-el="close" aria-label="Закрыть">
-            <svg class="el-icon" aria-hidden="true" viewBox="0 0 24 24">
-              <path d="M5 5l14 14M19 5 5 19" fill="none" />
-            </svg>
-          </button>
-        </div>
-        <nav class="el-menu">
-          <a href="index.html#masters">Мастера</a>
-          <a href="#programs">Программы и цены</a>
-          <button data-el="notice" data-note="Раздел «Пространство» готовится.">Пространство</button>
-          <button data-el="notice" data-note="Раздел «Обучение» готовится.">Обучение</button>
-          <button data-el="notice" data-note="Раздел «Контакты» готовится.">Контакты</button>
-        </nav>
+    <dialog id="menu" aria-label="Меню" closedby="any">
+      <div class="el-split">
+        <a class="el-brand" href="index.html"><img class="mark" alt="" src="assets/mark.svg" />ELYSIUM</a>
+        <button class="el-round" data-el="close" aria-label="Закрыть меню" autofocus>
+          <svg class="el-icon" aria-hidden="true" viewBox="0 0 24 24">
+            <path d="M5 5l14 14M19 5 5 19" />
+          </svg>
+        </button>
+      </div>
+      <nav class="el-menu" aria-label="Основная навигация">
+        <a href="index.html#masters"
+          >Мастера
+          <svg class="el-icon" aria-hidden="true" viewBox="0 0 24 24">
+            <path d="M5 19 19 5M6 5h13v13" />
+          </svg>
+        </a>
+        <a href="#programs"
+          >Программы и цены
+          <svg class="el-icon" aria-hidden="true" viewBox="0 0 24 24">
+            <path d="M5 19 19 5M6 5h13v13" />
+          </svg>
+        </a>
+      </nav>
+      <div class="el-soon">
+        <h2>Скоро</h2>
+        <ul>
+          <li>Пространство</li>
+          <li>Обучение</li>
+          <li>Контакты</li>
+        </ul>
+      </div>
+      <div class="el-location">
+        <svg class="el-icon" aria-hidden="true" viewBox="0 0 24 24">
+          <path d="M12 22S4 14 4 9a8 8 0 1 1 16 0c0 5-8 13-8 13ZM15 9a3 3 0 1 1-6 0 3 3 0 1 1 6 0" />
+        </svg>
+        Китай-город
       </div>
     </dialog>
     <dialog id="notice" aria-labelledby="title-notice">
