@@ -1,0 +1,354 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>ELYSIUM · Главная</title>
+    <link rel="icon" href="assets/mark.svg" />
+    <link
+      rel="preload"
+      href="assets/onest-cyrillic-wght-normal.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="preload" href="assets/onest-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="elysium.css" />
+    <script defer src="elysium.js"></script>
+    <link rel="stylesheet" href="hero.css" />
+    <script defer src="hero.js"></script>
+  </head>
+  <body class="el">
+    <header class="el-head el-wrap">
+      <a class="el-brand" href="index.html">
+        <svg class="mark" viewBox="0 0 48 48" style="stroke: none; fill: currentColor">
+          <path d="M43 6C20 1 3 10 7 20C10 27 23 27 34 21C22 23 13 21 13 17C13 11 27 7 43 6Z" />
+          <path d="M40 12C25 12 17 17 12 22C-6 39 19 53 44 31C20 43 3 35 15 24C22 18 30 16 40 12Z" />
+          <path d="M41 22C31 31 21 35 14 31C19 30 30 28 41 22Z" />
+        </svg>
+        ELYSIUM
+      </a>
+      <nav class="el-nav">
+        <a href="#masters">Мастера</a>
+        <a href="maria.html#programs">Программы и цены</a>
+        <button data-el="notice" data-note="Раздел «Пространство» готовится.">Пространство</button>
+        <button data-el="notice" data-note="Раздел «Обучение» готовится.">Обучение</button>
+        <button data-el="notice" data-note="Раздел «Контакты» готовится.">Контакты</button>
+      </nav>
+      <button class="el-place" data-el="notice" data-note="Раздел «Контакты» готовится.">
+        <svg class="el-icon" aria-hidden="true" viewBox="0 0 24 24">
+          <path
+            d="M12 22S4 14 4 9a8 8 0 1 1 16 0c0 5-8 13-8 13ZM15 9a3 3 0 1 1-6 0 3 3 0 1 1 6 0"
+            fill="none"
+          />
+        </svg>
+        Китай-город
+      </button>
+      <button class="el-mobile el-btn el-compact el-primary" data-el="request">Записаться</button>
+      <button class="el-round el-mobile" data-el="menu" aria-label="Меню">
+        <svg class="el-icon" aria-hidden="true" viewBox="0 0 24 24">
+          <path d="M3 8h18M3 16h18" fill="none" />
+        </svg>
+      </button>
+    </header>
+    <main class="el-wrap">
+      <section class="el-hero">
+        <div class="el-scene" aria-hidden="true">
+          <video
+            muted
+            loop
+            playsinline
+            preload="none"
+            poster="assets/hero.png"
+            data-src="assets/hero.mp4"
+          ></video>
+        </div>
+        <button type="button" class="el-round motion" aria-label="Приостановить видео" hidden>
+          <svg viewBox="0 0 24 24" class="el-icon" aria-hidden="true"><path d="M8 5v14M16 5v14" /></svg>
+        </button>
+        <div class="el-copy">
+          <div class="el-lead">Студия массажа в центре Москвы</div>
+          <h1 class="el-h1">
+            Эстетика в&nbsp;каждом
+            <br />
+            прикосновении
+          </h1>
+          <p class="el-body">
+            60 или 90 минут для себя. Темп и&nbsp;силу нажатия вы&nbsp;выбираете вместе с&nbsp;мастером.
+          </p>
+        </div>
+
+        <div class="el-actions">
+          <button class="el-btn el-primary" data-el="request">
+            Записаться
+            <svg class="el-icon" aria-hidden="true" viewBox="0 0 24 24">
+              <path d="M5 19 19 5M6 5h13v13" fill="none" />
+            </svg>
+          </button>
+          <a class="el-btn" href="maria.html#programs">Программы и цены</a>
+        </div>
+        <a class="el-link el-quiet el-next" href="#masters">
+          <span class="el-round">
+            <svg class="el-icon" aria-hidden="true" viewBox="0 0 24 24">
+              <path d="M12 3v18m-7-7 7 7 7-7" fill="none" />
+            </svg>
+          </span>
+          Выбрать мастера
+        </a>
+      </section>
+      <section class="el-block el-catalog" id="masters">
+        <div class="el-split el-title">
+          <h2 class="el-h2">Мастера ELYSIUM</h2>
+          <p>У каждого мастера свой почерк. Прочитайте описания и выберите, кто вам ближе.</p>
+        </div>
+        <div class="el-people">
+          <article class="el-person" id="maria">
+            <div class="el-cover" style="--image: url('assets/trio.png'); --pos: 0.3% 10%; --zoom: 303% auto">
+              <button class="el-play" data-el="clip" aria-label="Смотреть видео · Мария">
+                <span class="el-round el-glass">
+                  <svg class="el-icon" aria-hidden="true" viewBox="0 0 24 24">
+                    <path d="M6 4L20 12L6 20Z" fill="currentColor" />
+                  </svg>
+                </span>
+              </button>
+            </div>
+            <h3 class="el-h3">
+              <a class="el-name" href="maria.html">
+                Мария
+                <svg class="el-icon" aria-hidden="true" viewBox="0 0 24 24">
+                  <path d="M5 19 19 5M6 5h13v13" fill="none" />
+                </svg>
+              </a>
+            </h3>
+            <div class="el-tag">
+              <svg class="el-icon" aria-hidden="true" viewBox="0 0 24 24">
+                <path
+                  d="M3 18c0-3 4-5 9-5s9 2 9 5-18 3-18 0ZM7 10c0-2 3-4 6-4s5 1 5 3-11 4-11 1Z"
+                  fill="none"
+                />
+              </svg>
+              Камни и бамбук
+            </div>
+            <p class="el-small">Массаж горячими камнями или бамбуковыми палочками.</p>
+          </article>
+
+          <article class="el-person">
+            <div class="el-cover" style="--image: url('assets/trio.png'); --pos: 50% 0%; --zoom: 303% auto">
+              <button class="el-play" data-el="clip" aria-label="Смотреть видео · Соня">
+                <span class="el-round el-glass">
+                  <svg class="el-icon" aria-hidden="true" viewBox="0 0 24 24">
+                    <path d="M6 4L20 12L6 20Z" fill="currentColor" />
+                  </svg>
+                </span>
+              </button>
+            </div>
+            <h3 class="el-h3">
+              <button
+                class="el-name"
+                data-el="notice"
+                data-note="Соня · Сила нажатия. Отдельный профиль ещё не подготовлен."
+              >
+                Соня
+                <svg class="el-icon" aria-hidden="true" viewBox="0 0 24 24">
+                  <path d="M5 19 19 5M6 5h13v13" fill="none" />
+                </svg>
+              </button>
+            </h3>
+            <div class="el-tag">
+              <svg class="el-icon" aria-hidden="true" viewBox="0 0 24 24">
+                <path d="M2 12h1M6 8v8M10 4v16M14 7v10M18 9v6M22 12h-1" fill="none" />
+              </svg>
+              Сила нажатия
+            </div>
+            <p class="el-small">От мягких движений до глубокого разминания.</p>
+          </article>
+
+          <article class="el-person">
+            <div
+              class="el-cover"
+              style="--image: url('assets/trio.png'); --pos: 99.7% 10%; --zoom: 303% auto"
+            >
+              <button class="el-play" data-el="clip" aria-label="Смотреть видео · Наталья">
+                <span class="el-round el-glass">
+                  <svg class="el-icon" aria-hidden="true" viewBox="0 0 24 24">
+                    <path d="M6 4L20 12L6 20Z" fill="currentColor" />
+                  </svg>
+                </span>
+              </button>
+            </div>
+            <h3 class="el-h3">
+              <button
+                class="el-name"
+                data-el="notice"
+                data-note="Наталья · В четыре руки. Отдельный профиль ещё не подготовлен."
+              >
+                Наталья
+                <svg class="el-icon" aria-hidden="true" viewBox="0 0 24 24">
+                  <path d="M5 19 19 5M6 5h13v13" fill="none" />
+                </svg>
+              </button>
+            </h3>
+            <div class="el-tag">
+              <svg class="el-icon" aria-hidden="true" viewBox="0 0 24 24">
+                <path
+                  d="M15 12a6.5 6.5 0 1 1-13 0 6.5 6.5 0 1 1 13 0ZM22 12a6.5 6.5 0 1 1-13 0 6.5 6.5 0 1 1 13 0Z"
+                  fill="none"
+                />
+              </svg>
+              В четыре руки
+            </div>
+            <p class="el-small">Расслабляющий массаж только в паре с мастером.</p>
+          </article>
+
+          <article class="el-person">
+            <div class="el-cover" style="--image: url('assets/pair.png'); --pos: 3% 20%; --zoom: 213% auto">
+              <button class="el-play" data-el="clip" aria-label="Смотреть видео · Полина">
+                <span class="el-round el-glass">
+                  <svg class="el-icon" aria-hidden="true" viewBox="0 0 24 24">
+                    <path d="M6 4L20 12L6 20Z" fill="currentColor" />
+                  </svg>
+                </span>
+              </button>
+            </div>
+            <h3 class="el-h3">
+              <button
+                class="el-name"
+                data-el="notice"
+                data-note="Полина · После нагрузок. Отдельный профиль ещё не подготовлен."
+              >
+                Полина
+                <svg class="el-icon" aria-hidden="true" viewBox="0 0 24 24">
+                  <path d="M5 19 19 5M6 5h13v13" fill="none" />
+                </svg>
+              </button>
+            </h3>
+            <div class="el-tag">
+              <svg class="el-icon" aria-hidden="true" viewBox="0 0 24 24">
+                <path d="M2 12h5l3-8 4 16 3-8h5" fill="none" />
+              </svg>
+              После нагрузок
+            </div>
+            <p class="el-small">Спортивный массаж или расслабляющий сеанс.</p>
+          </article>
+
+          <article class="el-person">
+            <div class="el-cover" style="--image: url('assets/pair.png'); --pos: 97% 20%; --zoom: 213% auto">
+              <button class="el-play" data-el="clip" aria-label="Смотреть видео · Настя">
+                <span class="el-round el-glass">
+                  <svg class="el-icon" aria-hidden="true" viewBox="0 0 24 24">
+                    <path d="M6 4L20 12L6 20Z" fill="currentColor" />
+                  </svg>
+                </span>
+              </button>
+            </div>
+            <h3 class="el-h3">
+              <button
+                class="el-name"
+                data-el="notice"
+                data-note="Настя · Всё тело. Отдельный профиль ещё не подготовлен."
+              >
+                Настя
+                <svg class="el-icon" aria-hidden="true" viewBox="0 0 24 24">
+                  <path d="M5 19 19 5M6 5h13v13" fill="none" />
+                </svg>
+              </button>
+            </h3>
+            <div class="el-tag">
+              <svg class="el-icon" aria-hidden="true" viewBox="0 0 24 24">
+                <path d="M2 7q5-4 10 0t10 0M2 12q5-4 10 0t10 0M2 17q5-4 10 0t10 0" fill="none" />
+              </svg>
+              Всё тело
+            </div>
+            <p class="el-small">Мягкая проработка спины, шеи, рук и ног.</p>
+          </article>
+        </div>
+        <aside class="el-help">
+          <svg class="mark" viewBox="0 0 48 48" style="stroke: none; fill: currentColor">
+            <path d="M43 6C20 1 3 10 7 20C10 27 23 27 34 21C22 23 13 21 13 17C13 11 27 7 43 6Z" />
+            <path d="M40 12C25 12 17 17 12 22C-6 39 19 53 44 31C20 43 3 35 15 24C22 18 30 16 40 12Z" />
+            <path d="M41 22C31 31 21 35 14 31C19 30 30 28 41 22Z" />
+          </svg>
+          <div>
+            <h3 class="el-lead">Сложно выбрать?</h3>
+            <p class="el-small">Расскажите, какой массаж вам нравится. Мы подберём мастера и программу.</p>
+          </div>
+          <button class="el-btn el-primary" data-el="request" data-choice="Помогите выбрать мастера">
+            Написать администратору
+            <svg class="el-icon" aria-hidden="true" viewBox="0 0 24 24">
+              <path d="M5 19 19 5M6 5h13v13" fill="none" />
+            </svg>
+          </button>
+        </aside>
+      </section>
+    </main>
+
+    <dialog id="request" aria-labelledby="title-request">
+      <div class="el-stack">
+        <div class="el-split">
+          <h2 class="el-lead" id="title-request">Черновик обращения</h2>
+          <button class="el-round" data-el="close" aria-label="Закрыть">
+            <svg class="el-icon" aria-hidden="true" viewBox="0 0 24 24">
+              <path d="M5 5l14 14M19 5 5 19" fill="none" />
+            </svg>
+          </button>
+        </div>
+        <strong data-choice-label></strong>
+        <label class="el-field">
+          Текст для администратора
+          <textarea rows="4"></textarea>
+        </label>
+        <p class="el-small">
+          Сайт не отправляет сообщения и не бронирует время. Можно только скопировать текст.
+        </p>
+        <button class="el-btn el-primary" data-copy>Скопировать сообщение</button>
+        <p class="el-small" role="status"></p>
+      </div>
+    </dialog>
+    <dialog id="clip" aria-labelledby="title-clip">
+      <div class="el-stack">
+        <div class="el-split">
+          <h2 class="el-lead" id="title-clip">Видеознакомство</h2>
+          <button class="el-round" data-el="close" aria-label="Закрыть">
+            <svg class="el-icon" aria-hidden="true" viewBox="0 0 24 24">
+              <path d="M5 5l14 14M19 5 5 19" fill="none" />
+            </svg>
+          </button>
+        </div>
+        <video hidden controls playsinline style="width: 100%"></video>
+        <p>Видеознакомство пока недоступно.</p>
+      </div>
+    </dialog>
+    <dialog id="menu" aria-labelledby="title-menu">
+      <div class="el-stack">
+        <div class="el-split">
+          <h2 class="el-lead" id="title-menu">Меню</h2>
+          <button class="el-round" data-el="close" aria-label="Закрыть">
+            <svg class="el-icon" aria-hidden="true" viewBox="0 0 24 24">
+              <path d="M5 5l14 14M19 5 5 19" fill="none" />
+            </svg>
+          </button>
+        </div>
+        <nav class="el-menu">
+          <a href="#masters">Мастера</a>
+          <a href="maria.html#programs">Программы и цены</a>
+          <button data-el="notice" data-note="Раздел «Пространство» готовится.">Пространство</button>
+          <button data-el="notice" data-note="Раздел «Обучение» готовится.">Обучение</button>
+          <button data-el="notice" data-note="Раздел «Контакты» готовится.">Контакты</button>
+        </nav>
+      </div>
+    </dialog>
+    <dialog id="notice" aria-labelledby="title-notice">
+      <div class="el-stack">
+        <div class="el-split">
+          <h2 class="el-lead" id="title-notice">ELYSIUM</h2>
+          <button class="el-round" data-el="close" aria-label="Закрыть">
+            <svg class="el-icon" aria-hidden="true" viewBox="0 0 24 24">
+              <path d="M5 5l14 14M19 5 5 19" fill="none" />
+            </svg>
+          </button>
+        </div>
+        <p></p>
+      </div>
+    </dialog>
+  </body>
+</html>
