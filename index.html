@@ -15,8 +15,7 @@
     <link rel="preload" href="assets/onest-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="stylesheet" href="elysium.css" />
     <script defer src="elysium.js"></script>
-    <link rel="stylesheet" href="hero.css" />
-    <script defer src="hero.js"></script>
+    <link rel="stylesheet" href="hero.css?v=2" />
   </head>
   <body class="el">
     <header class="el-head el-wrap">
@@ -54,18 +53,8 @@
     <main class="el-wrap">
       <section class="el-hero">
         <div class="el-scene" aria-hidden="true">
-          <video
-            muted
-            loop
-            playsinline
-            preload="none"
-            poster="assets/hero.png"
-            data-src="assets/hero.mp4"
-          ></video>
+          <img src="assets/hero.png" width="1920" height="1080" alt="" fetchpriority="high" />
         </div>
-        <button type="button" class="el-round motion" aria-label="Приостановить видео" hidden>
-          <svg viewBox="0 0 24 24" class="el-icon" aria-hidden="true"><path d="M8 5v14M16 5v14" /></svg>
-        </button>
         <div class="el-copy">
           <div class="el-lead">Студия массажа в центре Москвы</div>
           <h1 class="el-h1">
